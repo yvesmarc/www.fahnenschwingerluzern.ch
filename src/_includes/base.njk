@@ -121,5 +121,36 @@
       audio.addEventListener('pause', () => musik.setAttribute('aria-pressed', 'false'));
     }
   </script>
+  {% if page.url == "/" and intro.aktiv and intro.bild %}
+  <div class="intro" id="intro" data-bis="{{ intro.bis }}" role="dialog" aria-modal="true" aria-label="Hinweis" hidden>
+    <div class="intro-box">
+      <button type="button" class="intro-zu" aria-label="Schliessen">×</button>
+      <img src="{{ intro.bild }}" alt="{{ intro.alt }}" width="1024" height="1536">
+      <div class="intro-knoepfe">
+        {% if intro.link %}<a class="knopf" href="{{ intro.link }}">{{ intro.linktext or "Mehr erfahren" }}</a>{% endif %}
+        <button type="button" class="knopf knopf-hell intro-zu2">Zur Homepage</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const box = document.getElementById('intro');
+      const bis = box.dataset.bis;
+      if (bis && new Date() > new Date(bis + 'T23:59:59')) return;
+      try { if (sessionStorage.getItem('intro-gesehen')) return; } catch (e) {}
+      box.hidden = false;
+      document.body.classList.add('intro-offen');
+      const zu = () => {
+        box.hidden = true;
+        document.body.classList.remove('intro-offen');
+        try { sessionStorage.setItem('intro-gesehen', '1'); } catch (e) {}
+      };
+      box.querySelectorAll('.intro-zu, .intro-zu2').forEach(b => b.addEventListener('click', zu));
+      box.addEventListener('click', e => { if (e.target === box) zu(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') zu(); });
+      box.querySelector('.intro-zu').focus();
+    })();
+  </script>
+  {% endif %}
 </body>
 </html>

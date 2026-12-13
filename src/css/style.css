@@ -342,3 +342,17 @@ nav>ul>li>a{box-shadow:0 0 0 2px #faf8f6}
 .seite-flagswinging .text img{max-width:min(520px,100%);height:auto;border-radius:6px;box-shadow:var(--schatten)}
 .seite-flagswinging .text a strong{display:inline-block;background:var(--rot);color:#fff;padding:.6rem 1.4rem;border-radius:999px}
 .seite-flagswinging .text a:has(strong){text-decoration:none}
+
+/* Intro-Flyer auf der Startseite */
+.intro{position:fixed;inset:0;z-index:100;background:rgba(20,20,20,.72);display:flex;align-items:center;justify-content:center;padding:2vh 1rem;animation:intro-ein .3s ease}
+.intro[hidden]{display:none}
+.intro-box{position:relative;background:#fff;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.4);padding:12px;max-height:96vh;display:flex;flex-direction:column;align-items:center}
+.intro-box img{display:block;max-height:calc(96vh - 90px);width:auto;max-width:min(92vw,620px);height:auto;border-radius:8px;object-fit:contain}
+.intro-knoepfe{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;padding:12px 0 2px}
+.intro-box .knopf-hell{background:#fff;color:var(--rot);border-color:var(--rot)}
+.intro-box .knopf-hell:hover{background:var(--rot);color:#fff}
+.intro-zu{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;border:none;background:var(--rot);color:#fff;font-size:1.6rem;line-height:1;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+.intro-zu:hover{background:var(--rot-dunkel)}
+body.intro-offen{overflow:hidden}
+@keyframes intro-ein{from{opacity:0}to{opacity:1}}
+@media (max-width:600px){.intro-zu{top:6px;right:6px}}

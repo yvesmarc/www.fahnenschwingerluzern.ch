@@ -205,6 +205,22 @@ collections:
           - { name: parkplatz, label: "Hinweis zum Parkieren", widget: string, required: false }
           - { name: danke, label: "Text nach dem Absenden", widget: string }
 
+  # ---------------------------------------------------------------- Intro / Flyer
+  - name: intro
+    label: Intro-Flyer
+    description: Flyer, der beim Aufruf der Startseite gross erscheint
+    files:
+      - name: intro
+        label: Intro-Flyer
+        file: src/_data/intro.json
+        fields:
+          - { name: aktiv, label: "Flyer anzeigen", widget: boolean, default: true }
+          - { name: bild, label: "Flyer (Bild)", widget: image, hint: "Hochformat, z.B. 1024 × 1536 Pixel" }
+          - { name: alt, label: "Beschreibung (für Blinde und Suchmaschinen)", widget: text }
+          - { name: bis, label: "Anzeigen bis und mit", widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, hint: "Danach verschwindet der Flyer automatisch." }
+          - { name: link, label: "Link des Knopfs", widget: string, required: false }
+          - { name: linktext, label: "Text des Knopfs", widget: string, required: false }
+
   # ---------------------------------------------------------------- Einstellungen
   - name: einstellungen
     label: Einstellungen
