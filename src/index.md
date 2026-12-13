@@ -26,6 +26,6 @@ kacheln:
 ---
 Die Fahnenschwinger-Vereinigung Luzern und Umgebung pflegt seit 1962 das Brauchtum des Fahnenschwingens. Wir sind eine gesellige Gruppe, die eine jahrhundertealte Tradition lebendig hält, und wir freuen uns über jedes neue Gesicht.
 
-![Hoher Schlängger by Lionel Dellberg](/assets/img/hoher-schlaengger.jpg)
+![Hoher Schlängger by Lionel Dellberg](/assets/img/hoher-schlaengger.webp)
 
 Fahnenschwingen verlangt Geschicklichkeit, Ausdauer und Teamgeist. Es ist eine kraftvolle Art, unsere Kultur zu feiern, und eine schöne Gelegenheit, neue Freunde zu finden.

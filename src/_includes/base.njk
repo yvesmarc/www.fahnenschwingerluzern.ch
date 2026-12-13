@@ -15,9 +15,8 @@
   <link rel="icon" href="/favicon.png">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <link rel="stylesheet" href="/css/style.css">
-  <style>.fuss{background-image:linear-gradient(rgba(20,20,20,.9),rgba(20,20,20,.94)),url("{{ site.hintergrund }}")}</style>
 </head>
-<body>
+<body id="top">
   <img class="seiten-figur" src="/assets/img/schwinger-comic.webp" alt="" width="900" height="1578">
   <a class="skip" href="#inhalt">Weiter zum Hauptinhalt</a>
   <header class="kopf">
@@ -58,21 +57,53 @@
   </main>
 
   <footer class="fuss">
+    <div class="fuss-band">
+      <div class="fuss-band-innen">
+        <div>
+          <p class="fuss-band-titel">Lust aufs Fahnenschwingen?</p>
+          <p class="fuss-band-text">{{ kontakt.text | replace("\n", " ") }}</p>
+        </div>
+        <p class="fuss-band-knoepfe">
+          <a class="knopf knopf-weiss" href="/kontakt/">Vorbeikommen</a>
+          <a class="knopf knopf-rahmen" href="/auftritt/">Auftritt buchen</a>
+        </p>
+      </div>
+    </div>
     <div class="fuss-raster">
-      <div>
-        <img src="{{ site.logo }}" alt="" width="56" height="56" class="fuss-logo">
-        <p><strong>{{ site.titel_zeile1 }}<br>{{ site.titel_zeile2 }}</strong></p>
+      <div class="fuss-verein">
+        <img src="{{ site.logo }}" alt="" width="96" height="96" class="fuss-logo">
+        <p><strong>{{ site.titel_zeile1 }}</strong><br><span class="rot">{{ site.titel_zeile2 }}</span></p>
+        <p class="fuss-klein">Wir pflegen das Brauchtum des Fahnenschwingens seit 1962.</p>
       </div>
       <div>
-        <p class="fuss-titel">Vereinsüebig</p>
-        {{ kontakt.text | md | safe }}
+        <p class="fuss-titel">Training</p>
+        <p>Mittwoch, 18:30 – 20:00 Uhr<br>{{ kontakt.ort }}<br>{{ kontakt.adresse | replace("\n", "<br>") | safe }}</p>
+        <p><a href="https://maps.google.com/?q={{ kontakt.karte_suche | urlencode }}" target="_blank" rel="noopener">Route planen →</a></p>
+      </div>
+      <div>
+        <p class="fuss-titel">Entdecken</p>
+        <ul class="fuss-links">
+          <li><a href="/news/">News</a></li>
+          <li><a href="/termine/">Jahresprogramm</a></li>
+          <li><a href="/verein/">Öber üs</a></li>
+          <li><a href="/videos/">Videos</a></li>
+          <li><a href="/sponsoring/">Gönner werden</a></li>
+        </ul>
       </div>
       <div>
         <p class="fuss-titel">Kontakt</p>
-        <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br><a href="/kontakt/">Kontaktformular</a></p>
+        <ul class="fuss-links">
+          <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li><a href="/kontakt/">Kontaktformular</a></li>
+          <li><a href="/auftritt/">Auftritt anfragen</a></li>
+          <li><a href="https://www.youtube.com/channel/UCG8MYbliwrmowzQOAKQ4ZYA" target="_blank" rel="noopener">YouTube-Kanal</a></li>
+        </ul>
       </div>
     </div>
-    <p class="fuss-copy">{{ site.copyright }} · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz &amp; Cookies</a></p>
+    <div class="fuss-unten">
+      <p>{{ site.copyright }}</p>
+      <p><a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz &amp; Cookies</a> · <a href="#top">Nach oben ↑</a></p>
+    </div>
   </footer>
 
   <script>

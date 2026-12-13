@@ -222,12 +222,13 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
 .seiten-figur{display:none}
 .inhalt,.fuss{position:relative;z-index:1}
 @media (min-width:1180px) and (min-aspect-ratio:3/2){
-  :root{--figur:calc(116vh * 0.5703);--figur-rand:4vw;--figur-ueber:260px}
+  :root{--figur:calc(116vh * 0.5703);--figur-rand:7vw;--figur-ueber:calc(var(--figur) * 0.44)}
   .seiten-figur{display:block;position:fixed;top:2vh;right:var(--figur-rand);height:116vh;width:auto;z-index:0;pointer-events:none}
   body{padding-right:calc(var(--figur) + var(--figur-rand) - var(--figur-ueber))}
   .kopf{position:relative;z-index:2}
   .fuss{z-index:3;margin-right:calc(var(--figur-ueber) - var(--figur) - var(--figur-rand));padding-right:calc(var(--figur) + var(--figur-rand) - var(--figur-ueber))}
   .kopf{border-top:0}
+  .fuss-band{margin-right:calc(var(--figur-ueber) - var(--figur) - var(--figur-rand));padding-right:calc(var(--figur) + var(--figur-rand) - var(--figur-ueber))}
 }
 
 /* Kopf: grosses Logo, Menü als Knöpfe */
@@ -293,3 +294,30 @@ nav>ul>li>a{font-size:clamp(.72rem,.5rem + .35vw,.92rem);padding:.42rem clamp(.4
 .auftritt .formular{margin-top:1.5rem}
 .archiv-hinweis{background:#fff4f4;border-left:4px solid var(--rot);padding:.7rem 1rem;border-radius:8px;font-size:.95rem}
 nav>ul>li>a{box-shadow:0 0 0 2px #faf8f6}
+
+/* Neue Fusszeile */
+.fuss{background:#fff;background-image:none;color:var(--text);border-top:0;font-size:.95rem;margin-top:4rem;box-shadow:0 -1px 0 rgba(0,0,0,.06)}
+.fuss a{color:var(--text);text-decoration:none}
+.fuss a:hover{color:var(--rot);text-decoration:underline}
+.fuss-band{background:var(--rot);color:#fff;background-image:linear-gradient(120deg,#c40000 0%,#a80000 100%)}
+.fuss-band-innen{max-width:var(--breite);margin:0 auto;padding:1.8rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.fuss-band-titel{font-family:"Overlock",sans-serif;font-weight:700;font-size:clamp(1.4rem,1rem + 1.2vw,2rem);margin:0;color:#fff}
+.fuss-band-text{margin:.2rem 0 0;opacity:.95;max-width:640px}
+.fuss-band-knoepfe{display:flex;gap:.7rem;flex-wrap:wrap;margin:0}
+.fuss .knopf-weiss{background:#fff;color:var(--rot);border-color:#fff}
+.fuss .knopf-weiss:hover{background:#fff4f4;color:var(--rot);text-decoration:none}
+.fuss .knopf-rahmen{background:transparent;color:#fff;border:2px solid #fff}
+.fuss .knopf-rahmen:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.fuss-raster{max-width:var(--breite);margin:0 auto;padding:2.6rem 1.25rem 2rem;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.fuss-raster p{margin:.3rem 0}
+.fuss-logo{width:96px;height:96px;border-radius:0;background:none;padding:0;margin-bottom:.6rem;display:block}
+.fuss-verein .rot{color:var(--rot);font-weight:700}
+.fuss-klein{color:#6b6b6b;font-size:.88rem}
+.fuss-titel{font-family:"Overlock",sans-serif;font-weight:700;font-size:1.15rem;color:#141414;margin:0 0 .5rem!important;padding-bottom:.35rem;border-bottom:3px solid var(--rot);display:inline-block}
+.fuss-links{list-style:none;margin:0;padding:0}
+.fuss-links li{margin:.3rem 0}
+.fuss-unten{border-top:1px solid #eee;max-width:var(--breite);margin:0 auto;padding:1rem 1.25rem 1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#6b6b6b}
+.fuss-unten p{margin:0}
+.fuss-unten a{color:#6b6b6b}
+@media (max-width:980px){.fuss-raster{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.fuss-raster{grid-template-columns:1fr}.fuss-band-innen{flex-direction:column;align-items:flex-start}}
