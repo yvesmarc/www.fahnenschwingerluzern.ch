@@ -3,7 +3,7 @@
 # danach automatisch neu veröffentlicht.
 backend:
   name: github
-  repo: BITTE-ANPASSEN/fahnenschwingerluzern   # wird beim Veröffentlichen gesetzt
+  repo: yvesmarc/www.fahnenschwingerluzern.ch
   branch: main
   commit_messages:
     create: "Neu: {{collection}} „{{slug}}“"
