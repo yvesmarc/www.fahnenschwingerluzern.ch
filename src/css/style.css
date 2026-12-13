@@ -196,3 +196,15 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
   .held-inhalt{padding:1.4rem 1.25rem 2rem}
   .held h1{font-size:2.6rem}
 }
+/* Titelbild ganz zeigen, Text darunter */
+.held{display:block;min-height:0;background:#1a1a1a;padding:0}
+.held::before{display:none}
+.held-bild{display:block;width:100%;max-width:1400px;height:auto;margin:0 auto}
+.held-inhalt{padding:2rem 1.25rem 4rem}
+.held h1{font-size:clamp(2.4rem,5vw,3.6rem);text-shadow:none}
+@media (min-width:981px){
+  .held-inhalt{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto auto;column-gap:2rem;align-items:end}
+  .held-vorzeile,.held h1,.held-text{grid-column:1}
+  .held-knoepfe{grid-column:2;grid-row:1 / 4;align-self:center}
+}
+@media (max-width:640px){.held{padding-top:0}.held-inhalt{padding:1.4rem 1.25rem 2rem}}

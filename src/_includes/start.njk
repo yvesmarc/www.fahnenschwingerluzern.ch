@@ -1,7 +1,8 @@
 ---
 layout: base.njk
 ---
-<section class="held" style="background-image:url('{{ titelbild or site.teilen_bild }}')">
+<section class="held">
+  <img class="held-bild" src="{{ titelbild or site.teilen_bild }}" alt="{{ site.titel_zeile1 }} {{ site.titel_zeile2 }}">
   <div class="held-inhalt">
     <p class="held-vorzeile">{{ site.titel_zeile1 }} {{ site.titel_zeile2 }}</p>
     <h1>{{ ueberschrift or "Willkommen" }}</h1>
