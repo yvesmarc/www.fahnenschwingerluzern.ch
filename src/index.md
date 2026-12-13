@@ -4,7 +4,7 @@ description: "Wir sind eine gesellige Gruppe von Fahnenschwingern. 1 mal pro Woc
 layout: start.njk
 ueberschrift: Willkommen
 einleitung: "Mittwochabend, 18:30 bis 20:00 Uhr, Turnhalle Chärnsmatt in Rothenburg. Kommt vorbei, wir freuen uns!"
-titelbild: /assets/img/vereinsbild.jpg
+titelbild: /assets/img/verein-gruppenbild.jpg
 klasse: zentriert
 ---
 Herzlich willkommen auf unserer Homepage bei der Fahnenschwinger-Vereinigung Luzern und Umgebung, wo wir das Brauchtum des Fahnenschwingens feiern und fördern! Wir sind eine gesellige Gruppe von Fahnenschwingern, die stolz darauf sind, eine jahrhundertealte Tradition am Leben zu erhalten. Aber wir brauchen Ihre Hilfe, um das Erbe des Fahnenschwingens zu bewahren und den Nachwuchs zu fördern.

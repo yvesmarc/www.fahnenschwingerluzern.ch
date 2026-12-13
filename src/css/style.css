@@ -18,8 +18,8 @@ h1,h2,h3{font-family:"Overlock",sans-serif;font-weight:700;line-height:1.15;colo
 .kopf{position:sticky;top:0;z-index:20;background:#fff;border-top:5px solid var(--rot);box-shadow:0 1px 0 var(--linie),0 4px 14px rgba(0,0,0,.04)}
 .kopf-zeile{max-width:var(--breite);margin:0 auto;padding:.6rem 1.25rem;display:flex;align-items:center;gap:1rem}
 .marke{display:flex;align-items:center;gap:.8rem;text-decoration:none;margin-right:auto;color:var(--text)}
-.logo{display:block;width:64px;height:64px;border-radius:50%;border:2px solid var(--rot);background:#fff;object-fit:cover}
-.titel{font-family:"Overlock",sans-serif;font-weight:700;line-height:1.1;font-size:1.25rem}
+.logo{display:block;width:92px;height:92px;border-radius:50%;background:#fff;object-fit:cover}
+.titel{font-family:"Overlock",sans-serif;font-weight:700;line-height:1.1;font-size:1.45rem}
 .titel span{display:block}
 .titel span+span{color:var(--rot);font-size:.95em}
 .musik{width:42px;height:42px;border:1px solid var(--linie);border-radius:50%;background:#fff;color:var(--rot);cursor:pointer;display:grid;place-items:center;flex:none}
@@ -64,7 +64,7 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
 
 /* Startseite */
 .inhalt.start{max-width:none;padding:0 0 4rem}
-.held{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;background-size:cover;background-position:center 30%;color:#fff}
+.held{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;background-size:cover;background-position:center 40%;color:#fff}
 .held::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72))}
 .held-inhalt{position:relative;max-width:var(--breite);width:100%;margin:0 auto;padding:3rem 1.25rem 3.5rem}
 .held-vorzeile{margin:0;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;opacity:.95}
@@ -171,7 +171,7 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
 @media (max-width:640px){
   body{font-size:16px}
   .kopf-zeile{padding:.5rem .9rem;gap:.6rem}
-  .logo{width:48px;height:48px}
+  .logo{width:64px;height:64px}
   .titel{font-size:1rem}
   .musik{width:38px;height:38px}
   .menu-knopf{padding:.5rem .8rem}
@@ -189,3 +189,10 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
 .inhalt>.text:has(.karten,.galerie,.videos){max-width:none}
 .text .karte-eintrag img,.text .galerie img,.text .news-kurz img{margin:0;display:block}
 .text .karte-eintrag img{border-radius:0}
+.held::before{background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.45) 40%,rgba(0,0,0,0) 70%),linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.55))}
+@media (max-width:640px){
+  .held{display:block;min-height:0;background-size:100% auto;background-position:center top;background-repeat:no-repeat;background-color:#1a1a1a;padding-top:48%}
+  .held::before{display:none}
+  .held-inhalt{padding:1.4rem 1.25rem 2rem}
+  .held h1{font-size:2.6rem}
+}
