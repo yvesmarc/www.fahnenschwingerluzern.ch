@@ -55,7 +55,7 @@ collections:
     format: frontmatter
     create: true
     slug: "{{slug}}"
-    sortable_fields: { fields: [date, title], default: { field: date, direction: descending } }
+    sortable_fields: [date, title]
     summary: "{{date | date('DD.MM.YYYY')}} – {{title}}"
     editor: { preview: true }
     fields:
@@ -74,7 +74,7 @@ collections:
     format: frontmatter
     create: true
     slug: "{{slug}}"
-    sortable_fields: { fields: [datum, title], default: { field: datum, direction: descending } }
+    sortable_fields: [datum, title]
     summary: "{{datum | date('DD.MM.YYYY')}} – {{title}}"
     media_folder: "/src/assets/img/alben/{{slug}}"
     public_folder: "/assets/img/alben/{{slug}}"
