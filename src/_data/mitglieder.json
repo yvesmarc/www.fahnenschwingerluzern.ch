@@ -84,11 +84,6 @@
           "foto": "/assets/img/mitglieder/anton-waser.jpg"
         },
         {
-          "name": "Robby Nuber",
-          "funktion": "",
-          "foto": "/assets/img/mitglieder/robby-nuber.jpg"
-        },
-        {
           "name": "Albert Gebistorf",
           "funktion": "",
           "foto": "/assets/img/mitglieder/albert-gebistorf.jpg"
@@ -99,11 +94,6 @@
           "foto": "/assets/img/mitglieder/nino-la-vigna.jpg"
         },
         {
-          "name": "Caroline Lehmann",
-          "funktion": "",
-          "foto": "/assets/img/mitglieder/caroline-lehmann.jpg"
-        },
-        {
           "name": "Markus Leisibach",
           "funktion": "",
           "foto": "/assets/img/mitglieder/markus-leisibach.jpg"
@@ -112,6 +102,11 @@
           "name": "Rolf Birchler",
           "funktion": "",
           "foto": "/assets/img/mitglieder/rolf-birchler.jpg"
+        },
+        {
+          "name": "Stephan Waser",
+          "funktion": "",
+          "foto": ""
         }
       ]
     },
@@ -119,9 +114,8 @@
       "titel": "Probejahr",
       "personen": [
         {
-          "name": "Stephan Waser",
-          "funktion": "",
-          "foto": "/assets/img/mitglieder/kein-foto.png"
+          "name": "Ruth",
+          "foto": ""
         }
       ]
     },
