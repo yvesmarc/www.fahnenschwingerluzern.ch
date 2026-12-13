@@ -6,13 +6,12 @@ klasse: zentriert
 ---
 Yoga, Tai Chi und Autogenes Training sind Schnee von gestern. Wer heute effizient trainieren, umfassend entspannen und nachhaltig vorsorgen will, setzt auf Fahnenschwingen!
 
-[Weitere Infos zum Buch «Flagswinging» (PDF)](http://www.der-lionel.ch/images/uploads/content/flagswinging.pdf)
+[![Buch FLAGSWINGING von Lionel Dellberg](https://exlibris.azureedge.net/covers/9783/9071/0052/3/9783907100523xxl.webp)](https://www.exlibris.ch/de/buecher-buch/deutschsprachige-buecher/lionel-dellberg/flagswinging/id/9783907100523/)
 
-[Leseprobe](https://issuu.com/midasverlag/docs/flagswinging_leseprobe)
+**FLAGSWINGING – Die Schweizer Antwort auf Yoga und Tai Chi**
+Lionel Dellberg und Dominic Zurbriggen · Midas · 64 Seiten · ISBN 978-3-907100-52-3
 
-[**HIER BESTELLEN !**](http://www.der-lionel.ch/de/index.php/news/flagswinging)
-
-[![Buch FLAGSWINGING by Lionel Dellberg](/assets/img/buch-flagswinging.jpg)](https://issuu.com/midasverlag/docs/flagswinging_leseprobe)
+[**HIER BESTELLEN (Ex Libris)**](https://www.exlibris.ch/de/buecher-buch/deutschsprachige-buecher/lionel-dellberg/flagswinging/id/9783907100523/)
 
 Ein Dankeschön an
 Lionel Dellberg (Autor & Fahnenschwinger)
