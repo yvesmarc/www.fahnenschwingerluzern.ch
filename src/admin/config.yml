@@ -31,14 +31,23 @@ collections:
     description: Texte und Bilder der einzelnen Seiten
     editor: { preview: true }
     files:
-      - { name: heimat, label: "Heimat (Startseite)", file: src/index.md, fields: &seitenfelder [
+      - { name: heimat, label: "Heimat (Startseite)", file: src/index.md, fields: [
+          { name: layout, label: "Layout", widget: hidden, default: start.njk },
+          { name: title, label: "Titel (Browser-Tab)", widget: string },
+          { name: description, label: "Kurzbeschreibung für Google", widget: text, required: false },
+          { name: ueberschrift, label: "Grosse Überschrift auf dem Titelbild", widget: string, required: false },
+          { name: einleitung, label: "Kurzer Text auf dem Titelbild", widget: text, required: false },
+          { name: titelbild, label: "Titelbild (gross, oben)", widget: image, required: false },
+          { name: klasse, label: "Text zentrieren?", widget: select, required: false, options: [ { label: "Ja, zentriert", value: zentriert }, { label: "Nein, linksbündig", value: "" } ] },
+          { name: body, label: "Inhalt", widget: markdown }
+        ] }
+      - { name: verein, label: "Öber üs", file: src/verein.md, fields: &seitenfelder [
           { name: title, label: "Titel (Browser-Tab)", widget: string },
           { name: description, label: "Kurzbeschreibung für Google", widget: text, required: false },
           { name: ueberschrift, label: "Überschrift auf der Seite", widget: string, required: false },
           { name: klasse, label: "Text zentrieren?", widget: select, required: false, options: [ { label: "Ja, zentriert", value: zentriert }, { label: "Nein, linksbündig", value: "" } ] },
           { name: body, label: "Inhalt", widget: markdown }
         ] }
-      - { name: verein, label: "Öber üs", file: src/verein.md, fields: *seitenfelder }
       - { name: geschichte, label: "Geschichte", file: src/geschichte.md, fields: *seitenfelder }
       - { name: schwuenge, label: "Schwüng", file: src/schwuenge.md, fields: *seitenfelder }
       - { name: vereinsuebung, label: "Vereinsüebig", file: src/vereinsuebung.md, fields: *seitenfelder }

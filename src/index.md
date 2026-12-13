@@ -1,10 +1,13 @@
 ---
 title: Fahnenschwinger Luzern
 description: "Wir sind eine gesellige Gruppe von Fahnenschwingern. 1 mal pro Woche üben wir. Jeweils am Mittwochabend von 18:30 bis 20:00 Uhr, in der Turnhalle Chärnsmatt in Rothenburg. Kommt vorbei, wir freuen uns!"
-ueberschrift: WILLKOMMEN
+layout: start.njk
+ueberschrift: Willkommen
+einleitung: "Mittwochabend, 18:30 bis 20:00 Uhr, Turnhalle Chärnsmatt in Rothenburg. Kommt vorbei, wir freuen uns!"
+titelbild: /assets/img/vereinsbild.jpg
 klasse: zentriert
 ---
-auf unserer Homepage bei der Fahnenschwinger-Vereinigung Luzern und Umgebung, wo wir das Brauchtum des Fahnenschwingens feiern und fördern! Wir sind eine gesellige Gruppe von Fahnenschwingern, die stolz darauf sind, eine jahrhundertealte Tradition am Leben zu erhalten. Aber wir brauchen Ihre Hilfe, um das Erbe des Fahnenschwingens zu bewahren und den Nachwuchs zu fördern.
+Herzlich willkommen auf unserer Homepage bei der Fahnenschwinger-Vereinigung Luzern und Umgebung, wo wir das Brauchtum des Fahnenschwingens feiern und fördern! Wir sind eine gesellige Gruppe von Fahnenschwingern, die stolz darauf sind, eine jahrhundertealte Tradition am Leben zu erhalten. Aber wir brauchen Ihre Hilfe, um das Erbe des Fahnenschwingens zu bewahren und den Nachwuchs zu fördern.
 
 **1 mal pro Woche üben wir, jeweils an Mittwochabend von 18:30 bis 20:00 Uhr, in der Turnhalle Chärnsmatt in Rothenburg. Wir laden Sie herzlich ein, vorbeizukommen und uns kennenzulernen.**
 Sie können uns gerne dabei zusehen oder sogar aktiv teilnehmen und das Fahnenschwingen ausprobieren.

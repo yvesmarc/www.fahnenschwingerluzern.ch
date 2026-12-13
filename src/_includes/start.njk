@@ -1,0 +1,39 @@
+---
+layout: base.njk
+---
+<section class="held" style="background-image:url('{{ titelbild or site.teilen_bild }}')">
+  <div class="held-inhalt">
+    <p class="held-vorzeile">{{ site.titel_zeile1 }} {{ site.titel_zeile2 }}</p>
+    <h1>{{ ueberschrift or "Willkommen" }}</h1>
+    {% if einleitung %}<p class="held-text">{{ einleitung }}</p>{% endif %}
+    <p class="held-knoepfe">
+      <a class="knopf" href="/kontakt/">Vorbeikommen</a>
+      <a class="knopf knopf-hell" href="/termine/">Zum Programm</a>
+    </p>
+  </div>
+</section>
+
+<div class="start-raster">
+  <section class="start-block">
+    <h2>Aus dem Programm</h2>
+    <ul class="termine kurz">
+      {% for t in termine.termine | batch(4) | first %}
+      <li><span class="datum">{{ t.datum }}</span><span class="anlass">{{ t.anlass }}</span></li>
+      {% endfor %}
+    </ul>
+    <p><a class="mehr" href="/termine/">Ganzes {{ termine.titel }} →</a></p>
+  </section>
+  <section class="start-block">
+    <h2>Neuste News</h2>
+    <ul class="news-kurz">
+      {% for p in collections.news | reverse | batch(3) | first %}
+      <li><a href="{{ p.url }}">{% if p.data.bild %}<img src="{{ p.data.bild }}" alt="" loading="lazy" width="96" height="72">{% endif %}<span><span class="beitrag-datum">{{ p.date | datumDe }}</span><strong>{{ p.data.title }}</strong></span></a></li>
+      {% endfor %}
+    </ul>
+    <p><a class="mehr" href="/news/">Alle News →</a></p>
+  </section>
+</div>
+
+<div class="text start-text {{ klasse }}">
+{{ content | safe }}
+</div>

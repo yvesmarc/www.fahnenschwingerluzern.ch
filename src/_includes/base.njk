@@ -15,14 +15,16 @@
   <link rel="icon" href="/favicon.png">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <link rel="stylesheet" href="/css/style.css">
-  <style>body{background-image:url("{{ site.hintergrund }}")}</style>
+  <style>.fuss{background-image:linear-gradient(rgba(20,20,20,.9),rgba(20,20,20,.94)),url("{{ site.hintergrund }}")}</style>
 </head>
 <body>
   <a class="skip" href="#inhalt">Weiter zum Hauptinhalt</a>
   <header class="kopf">
     <div class="kopf-zeile">
-      <a href="/" class="logo"><img src="{{ site.logo }}" alt="Logo {{ site.titel_zeile1 }} {{ site.titel_zeile2 }}" width="118" height="118"></a>
-      <a href="/" class="titel"><span>{{ site.titel_zeile1 }}</span><span>{{ site.titel_zeile2 }}</span></a>
+      <a href="/" class="marke">
+        <img class="logo" src="{{ site.logo }}" alt="" width="64" height="64">
+        <span class="titel"><span>{{ site.titel_zeile1 }}</span><span>{{ site.titel_zeile2 }}</span></span>
+      </a>
       {% if site.musik %}
       <button class="musik" type="button" aria-label="Musik abspielen: {{ site.musik_titel }}" title="{{ site.musik_titel }}" aria-pressed="false">
         <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
@@ -30,8 +32,8 @@
       </button>
       <audio src="{{ site.musik }}" preload="none"></audio>
       {% endif %}
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="hauptmenu"><span aria-hidden="true">☰</span> Menü</button>
     </div>
-    <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="hauptmenu">☰ Menü</button>
     <nav aria-label="Website" id="hauptmenu">
       <ul>
         {% for item in site.navigation %}
@@ -48,13 +50,26 @@
     </nav>
   </header>
 
-  <main id="inhalt" class="inhalt {{ klasse }}">
+  <main id="inhalt" class="inhalt {% if layout == 'start.njk' %}start{% else %}{{ klasse }}{% endif %}">
     {{ content | safe }}
   </main>
 
   <footer class="fuss">
-    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-    <p>{{ site.copyright }}</p>
+    <div class="fuss-raster">
+      <div>
+        <img src="{{ site.logo }}" alt="" width="56" height="56" class="fuss-logo">
+        <p><strong>{{ site.titel_zeile1 }}<br>{{ site.titel_zeile2 }}</strong></p>
+      </div>
+      <div>
+        <p class="fuss-titel">Vereinsüebig</p>
+        {{ kontakt.text | md | safe }}
+      </div>
+      <div>
+        <p class="fuss-titel">Kontakt</p>
+        <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br><a href="/kontakt/">Kontaktformular</a></p>
+      </div>
+    </div>
+    <p class="fuss-copy">{{ site.copyright }}</p>
   </footer>
 
   <script>
