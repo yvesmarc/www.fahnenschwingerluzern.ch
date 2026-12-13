@@ -4,7 +4,6 @@ layout: base.njk
 <section class="held">
   <img class="held-bild" src="{{ titelbild or site.teilen_bild }}" alt="{{ site.titel_zeile1 }} {{ site.titel_zeile2 }}">
   <div class="held-inhalt">
-    <p class="held-vorzeile">{{ site.titel_zeile1 }} {{ site.titel_zeile2 }}</p>
     <h1>{{ ueberschrift or "Willkommen" }}</h1>
     {% if einleitung %}<p class="held-text">{{ einleitung }}</p>{% endif %}
     <p class="held-knoepfe">
