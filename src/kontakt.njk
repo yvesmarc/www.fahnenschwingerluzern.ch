@@ -8,11 +8,12 @@ permalink: /kontakt/
 <div class="text zentriert">{{ kontakt.text | md | safe }}</div>
 <div class="kontakt">
   <div class="karte">
-    <div class="karte-platz" data-src="https://maps.google.com/maps?q={{ kontakt.karte_suche | urlencode }}&z=15&output=embed">
-      <button type="button" class="knopf">Karte anzeigen</button>
-      <small>Beim Anzeigen wird Google Maps geladen. <a href="/datenschutz/">Mehr dazu</a></small>
+    <iframe title="Karte {{ kontakt.ort }}" src="https://maps.google.com/maps?q={{ kontakt.karte_suche | urlencode }}&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="adresse-karte">
+      <p><strong>{{ kontakt.ort }}</strong><br>{{ kontakt.adresse | replace("\n", "<br>") | safe }}</p>
+      {% if kontakt.parkplatz %}<p class="parkplatz"><span aria-hidden="true">P</span> {{ kontakt.parkplatz }}</p>{% endif %}
+      <p><a href="https://maps.google.com/?q={{ kontakt.karte_suche | urlencode }}" target="_blank" rel="noopener">Route planen →</a></p>
     </div>
-    <p><strong>{{ kontakt.ort }},<br>{{ kontakt.adresse | replace("\n", ",<br>") | safe }}</strong></p>
   </div>
   <form class="formular" name="kontakt" method="POST" action="/danke/" data-netlify="true" netlify-honeypot="bot-feld">
     <p class="versteckt"><label>Nicht ausfüllen: <input name="bot-feld"></label></p>
@@ -25,10 +26,3 @@ permalink: /kontakt/
   </form>
 </div>
 
-<script>
-document.querySelector('.karte-platz button').addEventListener('click', e => {
-  const p = e.target.closest('.karte-platz'); const f = document.createElement('iframe');
-  f.title = 'Karte {{ kontakt.ort }}'; f.src = p.dataset.src; f.loading = 'lazy'; f.referrerPolicy = 'no-referrer-when-downgrade';
-  p.replaceWith(f);
-});
-</script>

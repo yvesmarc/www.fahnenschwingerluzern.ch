@@ -202,6 +202,7 @@ collections:
           - { name: ort, label: "Ort (Name)", widget: string }
           - { name: adresse, label: "Adresse", widget: text }
           - { name: karte_suche, label: "Adresse für die Karte", widget: string }
+          - { name: parkplatz, label: "Hinweis zum Parkieren", widget: string, required: false }
           - { name: danke, label: "Text nach dem Absenden", widget: string }
 
   # ---------------------------------------------------------------- Einstellungen

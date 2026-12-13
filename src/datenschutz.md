@@ -26,7 +26,7 @@ Diese Website selbst setzt keine Cookies und verwendet keine Analyse- oder Werbe
 
 Cookies können nur durch eingebettete Inhalte von Drittanbietern entstehen, und zwar erst dann, wenn Sie diese selbst aktivieren:
 
-- **Google Maps** (Google LLC): Die Karte auf der Kontaktseite wird erst geladen, wenn Sie auf «Karte anzeigen» klicken. Dabei werden Daten an Google übermittelt.
+- **Google Maps** (Google LLC): Auf der Kontaktseite ist eine Karte von Google Maps eingebunden. Beim Aufruf dieser Seite werden Daten wie Ihre IP-Adresse an Google übermittelt.
 - **YouTube** (Google LLC): Videos werden im erweiterten Datenschutzmodus (youtube-nocookie.com) eingebunden. Daten werden an YouTube übermittelt, sobald ein Video abgespielt wird.
 
 Weitere Informationen finden Sie in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
