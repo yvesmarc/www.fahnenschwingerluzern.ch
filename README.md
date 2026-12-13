@@ -9,7 +9,6 @@ Statische Homepage (Eleventy) mit Dashboard (Decap CMS) unter `/admin/`.
 - Mitglieder & Vorstand: `src/_data/mitglieder.json`
 - Kontakt: `src/_data/kontakt.json`
 - News: `src/news/*.md` (ein Beitrag pro Datei)
-- Fotoalben: `src/fotos/*.md`, Fotos in `src/assets/img/alben/<album>/`
 - Videos, Links, Radio/TV/Zeitung: `src/_data/videos.json`, `links.json`, `zeitungsartikel.json`
 - Titel, Logo, Menü, Musik: `src/_data/site.json`
 - Hochgeladene Bilder/Dateien: `src/assets/uploads/`

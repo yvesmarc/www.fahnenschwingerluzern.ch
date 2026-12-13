@@ -56,12 +56,8 @@
     },
     {
       "titel": "Medie",
-      "link": "/fotos/",
+      "link": "/videos/",
       "unterseiten": [
-        {
-          "titel": "Fotoalben",
-          "link": "/fotos/"
-        },
         {
           "titel": "Videos",
           "link": "/videos/"

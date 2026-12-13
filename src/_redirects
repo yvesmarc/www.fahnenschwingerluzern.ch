@@ -16,5 +16,6 @@
 /single-post/2017/12/21/zyt-f%C3%B6r-f%C3%B6nde   /news/zyt-foer-foende/   301
 /top-aktuell   /news/   301
 /blog   /news/   301
-/client-showcase   /fotos/   301
+/client-showcase   /   301
+/fotos/*   /   301
 /team-3   /sponsoring/   301

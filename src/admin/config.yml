@@ -73,27 +73,6 @@ collections:
       - { name: bild, label: "Vorschaubild für die News-Übersicht", widget: image, required: false }
       - { name: body, label: "Text", widget: markdown }
 
-  # ---------------------------------------------------------------- Fotoalben
-  - name: fotos
-    label: Fotoalben
-    label_singular: Fotoalbum
-    description: Fotoalben. Das neueste Album erscheint zuoberst.
-    folder: src/fotos
-    extension: md
-    format: frontmatter
-    create: true
-    slug: "{{slug}}"
-    sortable_fields: [datum, title]
-    summary: "{{datum | date('DD.MM.YYYY')}} – {{title}}"
-    media_folder: "/src/assets/img/alben/{{slug}}"
-    public_folder: "/assets/img/alben/{{slug}}"
-    fields:
-      - { name: title, label: "Titel", widget: string }
-      - { name: datum, label: "Datum", widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, picker_utc: true }
-      - { name: titelbild, label: "Titelbild (für die Übersicht)", widget: image, required: false, hint: "Leer lassen, dann wird das erste Foto genommen." }
-      - { name: bilder, label: "Fotos", label_singular: Foto, widget: list, field: { name: bild, label: "Foto", widget: image }, hint: "Mehrere Fotos: jeweils auf + Foto klicken. Reihenfolge per Ziehen ändern." }
-      - { name: body, label: "Text über dem Album", widget: markdown, required: false }
-
   # ---------------------------------------------------------------- Medien
   - name: medien
     label: Videos, Links, Zeitung
