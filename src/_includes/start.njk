@@ -37,12 +37,18 @@ layout: base.njk
   </section>
   <section class="start-block">
     <h2>Neuste News</h2>
+    {% set aktuell = collections.news | newsAktuell | reverse %}
+    {% if aktuell.length %}
     <ul class="news-kurz">
-      {% for p in collections.news | reverse | batch(3) | first %}
+      {% for p in aktuell | batch(3) | first %}
       <li><a href="{{ p.url }}">{% if p.data.bild %}<img src="{{ p.data.bild }}" alt="" loading="lazy" width="96" height="72">{% endif %}<span><span class="beitrag-datum">{{ p.date | datumDe }}</span><strong>{{ p.data.title }}</strong></span></a></li>
       {% endfor %}
     </ul>
     <p><a class="mehr" href="/news/">Alle News →</a></p>
+    {% else %}
+    <p>Neue Beiträge folgen bald. Bis dahin: Stöbere in unseren Erinnerungen der letzten Jahre.</p>
+    <p><a class="mehr" href="/news/archiv/">Zum News-Archiv →</a></p>
+    {% endif %}
   </section>
 </div>
 

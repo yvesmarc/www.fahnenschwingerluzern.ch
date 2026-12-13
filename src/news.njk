@@ -3,8 +3,11 @@ title: News
 description: Neuigkeiten der Fahnenschwinger-Vereinigung Luzern und Umgebung
 ueberschrift: News
 ---
+{% set aktuell = collections.news | newsAktuell | reverse %}
+{% set archiv = collections.news | newsArchiv %}
+{% if aktuell.length %}
 <ul class="karten">
-  {%- for p in collections.news | reverse %}
+  {%- for p in aktuell %}
   <li class="karte-eintrag">
     <a href="{{ p.url }}">
       {% if p.data.bild %}<img src="{{ p.data.bild }}" alt="" loading="lazy">{% endif %}
@@ -16,3 +19,16 @@ ueberschrift: News
   </li>
   {%- endfor %}
 </ul>
+{% else %}
+<div class="news-leer">
+  <p><strong>Neue Beiträge folgen bald.</strong> Was als Nächstes ansteht, findest du im Programm.</p>
+  <p><a class="knopf" href="/termine/">Zum Programm</a></p>
+</div>
+{% endif %}
+{% if archiv.length %}
+<div class="news-archiv-link">
+  <h2>Archiv</h2>
+  <p>Ältere Beiträge seit {{ (archiv | first).date | jahr }}: Heimatabende, Auftritte, Ausflüge und mehr.</p>
+  <p><a class="knopf knopf-rand" href="/news/archiv/">Zum News-Archiv ({{ archiv.length }} Beiträge)</a></p>
+</div>
+{% endif %}

@@ -83,11 +83,12 @@ collections:
     summary: "{{date | date('DD.MM.YYYY')}} – {{title}}"
     editor: { preview: true }
     fields:
-      - { name: title, label: "Titel", widget: string }
-      - { name: date, label: "Datum", widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, picker_utc: true }
-      - { name: bild, label: "Vorschaubild für die News-Übersicht", widget: image, required: false }
+      - { name: title, label: "Titel", widget: string, hint: "Kurz und klar, z.B. «Super Stimmung am Jodlerfest Zug»" }
+      - { name: date, label: "Datum", widget: datetime, default: "{{now}}", format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, picker_utc: true, hint: "Ist schon auf heute gesetzt." }
+      - { name: bild, label: "Foto", widget: image, required: false, hint: "Ein Foto genügt, direkt vom Handy. Es erscheint in der Übersicht und oben im Beitrag." }
+      - { name: body, label: "Text", widget: markdown, hint: "Zwei, drei Sätze reichen: Was war los, wo, wer war dabei." }
       - { name: entwurf, label: "Entwurf (noch nicht auf der Homepage zeigen)", widget: boolean, default: false, required: false }
-      - { name: body, label: "Text", widget: markdown }
+      - { name: archiv, label: "Ins Archiv legen", widget: boolean, default: false, required: false, hint: "Beiträge kommen nach 2 Jahren automatisch ins Archiv." }
 
   # ---------------------------------------------------------------- Medien
   - name: medien

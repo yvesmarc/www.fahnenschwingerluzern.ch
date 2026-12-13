@@ -25,6 +25,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("istArchiv", (d) =>
     d instanceof Date && (Date.now() - d.getTime()) > 2 * 365 * 24 * 3600 * 1000);
 
+  // News: aktuell = jünger als 2 Jahre und nicht von Hand ins Archiv gelegt
+  eleventyConfig.addFilter("newsAktuell", (liste) => (liste || []).filter(p =>
+    !p.data.archiv && !((Date.now() - p.date.getTime()) > 2 * 365 * 24 * 3600 * 1000)));
+  eleventyConfig.addFilter("newsArchiv", (liste) => (liste || []).filter(p =>
+    p.data.archiv || (Date.now() - p.date.getTime()) > 2 * 365 * 24 * 3600 * 1000));
+  eleventyConfig.addFilter("jahr", (d) => d instanceof Date ? d.getFullYear() : "");
+
   eleventyConfig.addFilter("istAktiv", (link, url) =>
     typeof url !== "string" ? false : link === "/" ? url === "/" : url.startsWith(link));
 

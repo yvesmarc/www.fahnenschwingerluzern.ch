@@ -1,0 +1,28 @@
+---
+title: News-Archiv
+description: Ältere Beiträge der Fahnenschwinger-Vereinigung Luzern und Umgebung
+permalink: /news/archiv/
+ueberschrift: News-Archiv
+---
+<p class="archiv-intro"><a href="/news/">← Zurück zu den aktuellen News</a></p>
+{% set archiv = collections.news | newsArchiv | reverse %}
+{% set jahrVorher = "" %}
+{%- for p in archiv %}
+{% set j = p.date | jahr %}
+{% if j != jahrVorher %}
+{% if jahrVorher %}</ul>{% endif %}
+<h2 class="archiv-jahr">{{ j }}</h2>
+<ul class="karten">
+{% set jahrVorher = j %}
+{% endif %}
+  <li class="karte-eintrag">
+    <a href="{{ p.url }}">
+      {% if p.data.bild %}<img src="{{ p.data.bild }}" alt="" loading="lazy">{% endif %}
+      <span class="karte-text">
+        <span class="beitrag-datum">{{ p.date | datumDe }}</span>
+        <strong>{{ p.data.title }}</strong>
+      </span>
+    </a>
+  </li>
+{%- endfor %}
+{% if jahrVorher %}</ul>{% endif %}

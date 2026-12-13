@@ -2,11 +2,13 @@
 layout: base.njk
 ---
 <article class="beitrag">
-  <p class="zurueck"><a href="/news/">← Alle News</a></p>
+  {% set imArchiv = archiv or (page.date | istArchiv) %}
+  <p class="zurueck">{% if imArchiv %}<a href="/news/archiv/">← News-Archiv</a>{% else %}<a href="/news/">← Alle News</a>{% endif %}</p>
   <h1 class="seiten-titel">{{ title }}</h1>
   <p class="beitrag-datum">{{ page.date | datumDe }}</p>
-  {% if page.date | istArchiv %}<p class="archiv-hinweis">Dieser Beitrag stammt aus unserem Archiv. Anmeldungen und Angaben darin sind nicht mehr aktuell.</p>{% endif %}
+  {% if imArchiv %}<p class="archiv-hinweis">Dieser Beitrag stammt aus unserem Archiv. Anmeldungen und Angaben darin sind nicht mehr aktuell.</p>{% endif %}
   <div class="text">
+{% if bild and not (bild in content) %}<p><img src="{{ bild }}" alt="{{ title }}"></p>{% endif %}
 {{ content | safe }}
   </div>
 </article>
