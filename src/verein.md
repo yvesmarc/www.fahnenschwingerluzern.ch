@@ -21,3 +21,5 @@ Wir freuen uns, Sie bald bei uns zu begrüssen!
 
 Herzliche Grüsse,
 Die Fahnenschwinger-Vereinigung Luzern und Umgebung
+
+{% include "mitglieder-liste.njk" %}

@@ -29,10 +29,6 @@
       "link": "/verein/",
       "unterseiten": [
         {
-          "titel": "Mitglieder & Vorstand",
-          "link": "/vorstand/"
-        },
-        {
           "titel": "Geschichte",
           "link": "/geschichte/"
         },
