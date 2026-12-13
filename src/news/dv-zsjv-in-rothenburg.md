@@ -17,7 +17,7 @@ In Rothenburg
 
 Delegiertenversammlung ZSJV in Rothenburg
 
-[Hier](http://tickez.yourticket.ch/a.php) anmelden für die DV:  [Anmeldung](http://tickez.yourticket.ch/a.php)
+Die Anmeldung für die DV ist abgeschlossen.
 
 Wir freuen uns auf Ihre Teilnahme und
 

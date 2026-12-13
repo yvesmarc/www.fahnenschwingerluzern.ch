@@ -21,8 +21,12 @@ export default function (eleventyConfig) {
     if (isNaN(x)) return d;
     return `${x.getUTCDate()}. ${monate[x.getUTCMonth()]} ${x.getUTCFullYear()}`;
   });
+  // Beiträge, die älter als zwei Jahre sind, gelten als Archiv
+  eleventyConfig.addFilter("istArchiv", (d) =>
+    d instanceof Date && (Date.now() - d.getTime()) > 2 * 365 * 24 * 3600 * 1000);
+
   eleventyConfig.addFilter("istAktiv", (link, url) =>
-    link === "/" ? url === "/" : url.startsWith(link));
+    typeof url !== "string" ? false : link === "/" ? url === "/" : url.startsWith(link));
 
   return {
     dir: { input: "src", output: "_site", includes: "_includes", data: "_data" },

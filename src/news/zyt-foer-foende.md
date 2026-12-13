@@ -7,7 +7,7 @@ bild: "/assets/img/news/zyt-foer-foende-1.png"
 
 **DIE ONLINE-ANMELDUNG IST AUFGESCHALTET**
 
-[www.jodlerfest-schoetz.ch](http://www.jodlerfest-schoetz.ch)
+www.jodlerfest-schoetz.ch
 
 HERZLICH WILLKOMMEN
 
@@ -23,7 +23,7 @@ IN SCHÖTZ
 
 Wir freuen uns auf zahlreiche aktive Teil-nehmerinnen und Teilnehmer in den Sparten Jodeln, Alphorn- und Büchelblasen sowie Fahnenschwingen und danken für eine rasche Anmeldung.
 
-Hier hast du die Möglichkeit, dich bis am **28. Februar 2018**direkt und unkompliziert über das Internet anzumelden: [**www.ifv-ejv.ch**](http://www.ifv-ejv.ch)
+Hier hast du die Möglichkeit, dich bis am **28. Februar 2018** direkt und unkompliziert über das Internet anzumelden: www.ifv-ejv.ch (Anmeldung abgeschlossen)
 
 Auf Wunsch stellen wir dir die Anmeldeformulare auch per Post zu.
 
@@ -31,7 +31,7 @@ Die entsprechenden Anfragen nehmen wir unter
 
 Tel. 079 272 85 18 oder [**wettvortraege@jodlerfest-schoetz.ch**](mailto:wettvortraege@jodlerfest-schoetz.ch?subject=) entgegen.
 
-Bei Interesse an Übernachtungsmöglichkeiten findest du ebenfalls auf unserer Webseite unter [**www.jodlerfest-schoetz.ch/fest/unterkunft**](http://www.jodlerfest-schoetz.ch/fest/unterkunft)ein entsprechendes Anfrageformular. Die zuständigen Personen nehmen nach deiner Anfrage gerne Kontakt mit dir auf.
+Bei Interesse an Übernachtungsmöglichkeiten findest du ebenfalls auf unserer Webseite unter www.jodlerfest-schoetz.ch/fest/unterkunft ein entsprechendes Anfrageformular. Die zuständigen Personen nehmen nach deiner Anfrage gerne Kontakt mit dir auf.
 
 Für Fragen oder bei Problemen bei der Anmeldung wende dich an die
 

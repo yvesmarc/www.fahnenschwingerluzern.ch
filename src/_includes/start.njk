@@ -13,6 +13,18 @@ layout: base.njk
   </div>
 </section>
 
+{% if kacheln %}
+<div class="kacheln">
+  {% for k in kacheln %}
+  <a class="kachel" href="{{ k.link }}">
+    <h2>{{ k.titel }}</h2>
+    <p>{{ k.text }}</p>
+    <span class="mehr">{{ k.linktext or "Mehr" }} →</span>
+  </a>
+  {% endfor %}
+</div>
+{% endif %}
+
 <div class="start-raster">
   <section class="start-block">
     <h2>Aus dem Programm</h2>

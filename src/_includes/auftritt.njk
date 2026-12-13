@@ -1,0 +1,29 @@
+---
+layout: base.njk
+---
+<div class="auftritt">
+  <h1 class="seiten-titel">{{ ueberschrift or title }}</h1>
+  <div class="text">{{ content | safe }}</div>
+  <form class="formular" name="auftritt" method="POST" action="/danke/" data-netlify="true" netlify-honeypot="bot-feld">
+    <p class="versteckt"><label>Nicht ausfüllen: <input name="bot-feld"></label></p>
+    <div class="zwei">
+      <label>Name *<input name="name" required autocomplete="name"></label>
+      <label>E-Mail *<input name="email" type="email" required autocomplete="email"></label>
+      <label>Telefon<input name="telefon" type="tel" autocomplete="tel"></label>
+      <label>Art des Anlasses
+        <select name="anlass">
+          <option>Hochzeit</option><option>Geburtstag / Jubiläum</option><option>Firmenanlass</option><option>Dorffest / Verein</option><option>Anderes</option>
+        </select>
+      </label>
+      <label>Datum<input name="datum" type="date"></label>
+      <label>Ort<input name="ort"></label>
+      <label>Drinnen oder draussen?
+        <select name="drinnen_draussen"><option>Draussen</option><option>Drinnen</option><option>Noch offen</option></select>
+      </label>
+      <label>Anzahl Gäste (ca.)<input name="gaeste" inputmode="numeric"></label>
+    </div>
+    <label>Was stellst du dir vor?<textarea name="mitteilung" rows="5"></textarea></label>
+    <p class="hinweis">Ihre Angaben verwenden wir nur, um Ihre Anfrage zu beantworten. Siehe <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+    <button class="knopf" type="submit">Anfrage senden</button>
+  </form>
+</div>

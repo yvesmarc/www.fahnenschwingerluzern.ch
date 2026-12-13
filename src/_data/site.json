@@ -77,6 +77,10 @@
           "link": "/kontakt/"
         },
         {
+          "titel": "Auftritt buchen",
+          "link": "/auftritt/"
+        },
+        {
           "titel": "Links",
           "link": "/links/"
         }

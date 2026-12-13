@@ -6,18 +6,26 @@ ueberschrift: Willkommen
 einleitung: "Mittwochabend, 18:30 bis 20:00 Uhr, Turnhalle Chärnsmatt in Rothenburg. Kommt vorbei, wir freuen uns!"
 titelbild: /assets/img/verein-gruppenbild.jpg
 klasse: zentriert
+kacheln:
+  - titel: Zuschauen
+    text: "Komm am Mittwochabend in die Turnhalle Chärnsmatt und schau uns beim Training zu. Eine Anmeldung braucht es nicht."
+    link: /kontakt/
+    linktext: So findest du uns
+  - titel: Ausprobieren
+    text: "Lust, selbst eine Fahne zu schwingen? Wir zeigen dir die ersten Schwünge, in unseren Kursen für Anfänger und Fortgeschrittene."
+    link: /termine/
+    linktext: Kursdaten ansehen
+  - titel: Unterstützen
+    text: "Als Gönner oder Passivmitglied hilfst du uns, den Nachwuchs auszubilden und das Brauchtum lebendig zu halten."
+    link: /sponsoring/
+    linktext: Gönner werden
+  - titel: Auftritt buchen
+    text: "Hochzeit, Firmenanlass oder Dorffest: Wir schwingen auch bei dir. Frag uns unverbindlich an."
+    link: /auftritt/
+    linktext: Auftritt anfragen
 ---
-Herzlich willkommen auf unserer Homepage bei der Fahnenschwinger-Vereinigung Luzern und Umgebung, wo wir das Brauchtum des Fahnenschwingens feiern und fördern! Wir sind eine gesellige Gruppe von Fahnenschwingern, die stolz darauf sind, eine jahrhundertealte Tradition am Leben zu erhalten. Aber wir brauchen Ihre Hilfe, um das Erbe des Fahnenschwingens zu bewahren und den Nachwuchs zu fördern.
-
-**1 mal pro Woche üben wir, jeweils an Mittwochabend von 18:30 bis 20:00 Uhr, in der Turnhalle Chärnsmatt in Rothenburg. Wir laden Sie herzlich ein, vorbeizukommen und uns kennenzulernen.**
-Sie können uns gerne dabei zusehen oder sogar aktiv teilnehmen und das Fahnenschwingen ausprobieren.
+Die Fahnenschwinger-Vereinigung Luzern und Umgebung pflegt seit 1962 das Brauchtum des Fahnenschwingens. Wir sind eine gesellige Gruppe, die eine jahrhundertealte Tradition lebendig hält, und wir freuen uns über jedes neue Gesicht.
 
 ![Hoher Schlängger by Lionel Dellberg](/assets/img/hoher-schlaengger.jpg)
 
-Es gibt viele Gründe, warum das Fahnenschwingen ein so faszinierender Sport ist. Es erfordert Geschicklichkeit, Ausdauer und Teamwork. Es ist eine kraftvolle Art, unsere Kultur und Traditionen zu feiern. Und es ist eine grossartige Möglichkeit, neue Freunde zu finden und Teil einer Gemeinschaft zu werden.
-
-Als Gönner oder aktiver Teilnehmer können Sie einen wertvollen Beitrag zur Förderung des Nachwuchses leisten. Sie helfen uns, die nächste Generation von Fahnenschwingern auszubilden und zu unterstützen. Sie ermöglichen es uns, unsere Veranstaltungen und Wettkämpfe zu organisieren und zu verbessern. Und Sie tragen dazu bei, dass das Brauchtum des Fahnenschwingens auch in Zukunft lebendig bleibt.
-
-![QR-Code](/assets/img/qr-1.jpg) ![QR-Code](/assets/img/qr-2.jpg)
-
-Also, worauf warten Sie noch? Kommen Sie vorbei und werden Sie Teil unserer Gemeinschaft. Entdecken Sie das Fahnenschwingen und erleben Sie die Freude, die es bringen kann. Wir freuen uns darauf, Sie kennenzulernen!
+Fahnenschwingen verlangt Geschicklichkeit, Ausdauer und Teamgeist. Es ist eine kraftvolle Art, unsere Kultur zu feiern, und eine schöne Gelegenheit, neue Freunde zu finden.

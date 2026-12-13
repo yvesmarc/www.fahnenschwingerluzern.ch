@@ -9,9 +9,9 @@ Am Alphorn wurden wir von den Brüdern Christen begleitet und mit Wunderschönen
 
 Anschließend konnten wir noch eine Prominente Person mit uns ablichten lassen.
 
-[HIER](http://www.facebook.com/buergenstockresort/posts/2150425571666974) geht es zum Facebook Post vom Bürgenstock Resort
+[HIER](https://www.facebook.com/buergenstockresort/posts/2150425571666974) geht es zum Facebook Post vom Bürgenstock Resort
 
-[HIER](http://www.luzernerzeitung.ch/zentralschweiz/nidwalden/dem-glanz-und-glamour-nahe-ld.1057707) geht es zur online Ausgabe der Luzerner Zeitung mit einer Ausführlichen Berichterstattung Inkl. Video
+[HIER](https://www.luzernerzeitung.ch/zentralschweiz/nidwalden/dem-glanz-und-glamour-nahe-ld.1057707) geht es zur online Ausgabe der Luzerner Zeitung mit einer Ausführlichen Berichterstattung Inkl. Video
 
 ![Fähndler auf dem Bürgenstock](/assets/img/news/faehndler-auf-dem-buergenstock-1.jpg)
 

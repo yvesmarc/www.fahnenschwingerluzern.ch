@@ -6,6 +6,10 @@ klasse: zentriert
 ---
 ### Benennung der Schwünge
 
+Jeder Schwung im Fahnenschwingen hat seinen eigenen Namen, zum Beispiel «Dächli», «Schnecke» oder «Hoher Schlängger». Die Schwünge sind in die Kategorien 0 bis 7 eingeteilt.
+
+Die folgenden Tafeln zeigen alle Schwünge mit ihren Namen.
+
 ![](/assets/img/schwung-icon.png)
 
 ![Schwungkategorie 0 + 1](/assets/img/schwungkategorie-0-1.png)

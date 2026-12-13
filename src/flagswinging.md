@@ -8,11 +8,11 @@ Yoga, Tai Chi und Autogenes Training sind Schnee von gestern. Wer heute effizien
 
 [Weitere Infos zum Buch «Flagswinging» (PDF)](http://www.der-lionel.ch/images/uploads/content/flagswinging.pdf)
 
-[Leseprobe](http://issuu.com/midasverlag/docs/flagswinging_leseprobe)
+[Leseprobe](https://issuu.com/midasverlag/docs/flagswinging_leseprobe)
 
 [**HIER BESTELLEN !**](http://www.der-lionel.ch/de/index.php/news/flagswinging)
 
-[![Buch FLAGSWINGING by Lionel Dellberg](/assets/img/buch-flagswinging.jpg)](http://issuu.com/midasverlag/docs/flagswinging_leseprobe)
+[![Buch FLAGSWINGING by Lionel Dellberg](/assets/img/buch-flagswinging.jpg)](https://issuu.com/midasverlag/docs/flagswinging_leseprobe)
 
 Ein Dankeschön an
 Lionel Dellberg (Autor & Fahnenschwinger)

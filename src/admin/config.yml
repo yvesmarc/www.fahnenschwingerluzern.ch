@@ -38,6 +38,11 @@ collections:
           { name: ueberschrift, label: "Grosse Überschrift auf dem Titelbild", widget: string, required: false },
           { name: einleitung, label: "Kurzer Text auf dem Titelbild", widget: text, required: false },
           { name: titelbild, label: "Titelbild (gross, oben)", widget: image, required: false },
+          { name: kacheln, label: "Kacheln unter dem Titelbild", label_singular: "Kachel", widget: list, required: false, fields: [
+              { name: titel, label: "Titel", widget: string },
+              { name: text, label: "Text", widget: text },
+              { name: link, label: "Link (z. B. /kontakt/)", widget: string },
+              { name: linktext, label: "Linktext", widget: string, required: false } ] },
           { name: klasse, label: "Text zentrieren?", widget: select, required: false, options: [ { label: "Ja, zentriert", value: zentriert }, { label: "Nein, linksbündig", value: "" } ] },
           { name: body, label: "Inhalt", widget: markdown }
         ] }
@@ -53,6 +58,14 @@ collections:
       - { name: vereinsuebung, label: "Vereinsüebig", file: src/vereinsuebung.md, fields: *seitenfelder }
       - { name: flagswinging, label: "Flagswinging", file: src/flagswinging.md, fields: *seitenfelder }
       - { name: sponsoring, label: "Sponsoring & Gönner", file: src/sponsoring.md, fields: *seitenfelder }
+      - { name: auftritt, label: "Auftritt buchen", file: src/auftritt.md, fields: [
+          { name: layout, label: "Layout", widget: hidden, default: auftritt.njk },
+          { name: permalink, label: "Adresse", widget: hidden, default: /auftritt/ },
+          { name: title, label: "Titel (Browser-Tab)", widget: string },
+          { name: description, label: "Kurzbeschreibung für Google", widget: text, required: false },
+          { name: ueberschrift, label: "Überschrift auf der Seite", widget: string, required: false },
+          { name: body, label: "Text über dem Formular", widget: markdown }
+        ] }
       - { name: impressum, label: "Impressum", file: src/impressum.md, fields: *seitenfelder }
       - { name: datenschutz, label: "Datenschutz & Cookies", file: src/datenschutz.md, fields: *seitenfelder }
 
@@ -73,6 +86,7 @@ collections:
       - { name: title, label: "Titel", widget: string }
       - { name: date, label: "Datum", widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, picker_utc: true }
       - { name: bild, label: "Vorschaubild für die News-Übersicht", widget: image, required: false }
+      - { name: entwurf, label: "Entwurf (noch nicht auf der Homepage zeigen)", widget: boolean, default: false, required: false }
       - { name: body, label: "Text", widget: markdown }
 
   # ---------------------------------------------------------------- Medien
