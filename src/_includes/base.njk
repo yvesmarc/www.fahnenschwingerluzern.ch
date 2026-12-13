@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and page.url != "/" %}{{ title }} | {% endif %}{{ site.kurzname }}</title>
+  <meta name="description" content="{{ description or site.beschreibung }}">
+  <meta name="author" content="{{ site.kurzname }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{% if title and page.url != '/' %}{{ title }} | {% endif %}{{ site.kurzname }}">
+  <meta property="og:description" content="{{ description or site.beschreibung }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}{{ site.teilen_bild }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.png">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>body{background-image:url("{{ site.hintergrund }}")}</style>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Weiter zum Hauptinhalt</a>
+  <header class="kopf">
+    <div class="kopf-zeile">
+      <a href="/" class="logo"><img src="{{ site.logo }}" alt="Logo {{ site.titel_zeile1 }} {{ site.titel_zeile2 }}" width="118" height="118"></a>
+      <a href="/" class="titel"><span>{{ site.titel_zeile1 }}</span><span>{{ site.titel_zeile2 }}</span></a>
+      {% if site.musik %}
+      <button class="musik" type="button" aria-label="Musik abspielen: {{ site.musik_titel }}" title="{{ site.musik_titel }}" aria-pressed="false">
+        <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+      </button>
+      <audio src="{{ site.musik }}" preload="none"></audio>
+      {% endif %}
+    </div>
+    <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="hauptmenu">☰ Menü</button>
+    <nav aria-label="Website" id="hauptmenu">
+      <ul>
+        {% for item in site.navigation %}
+        <li class="{% if item.unterseiten %}hat-unter{% endif %}">
+          <a href="{{ item.link }}"{% if item.link | istAktiv(page.url) %} aria-current="page"{% endif %}>{{ item.titel }}</a>
+          {% if item.unterseiten %}
+          <ul>
+            {% for u in item.unterseiten %}<li><a href="{{ u.link }}"{% if u.link | istAktiv(page.url) %} aria-current="page"{% endif %}>{{ u.titel }}</a></li>{% endfor %}
+          </ul>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inhalt" class="inhalt {{ klasse }}">
+    {{ content | safe }}
+  </main>
+
+  <footer class="fuss">
+    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p>{{ site.copyright }}</p>
+  </footer>
+
+  <script>
+    const knopf = document.querySelector('.menu-knopf');
+    knopf.addEventListener('click', () => {
+      const offen = knopf.getAttribute('aria-expanded') === 'true';
+      knopf.setAttribute('aria-expanded', String(!offen));
+      document.body.classList.toggle('menu-offen', !offen);
+    });
+    const musik = document.querySelector('.musik');
+    if (musik) {
+      const audio = document.querySelector('audio');
+      musik.addEventListener('click', () => { audio.paused ? audio.play() : audio.pause(); });
+      audio.addEventListener('play', () => musik.setAttribute('aria-pressed', 'true'));
+      audio.addEventListener('pause', () => musik.setAttribute('aria-pressed', 'false'));
+    }
+  </script>
+</body>
+</html>

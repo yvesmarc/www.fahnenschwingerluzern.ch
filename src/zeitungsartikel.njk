@@ -1,0 +1,10 @@
+---
+title: Radio, TV, Zeitung | Fahnenschwinger Luzern
+description: Berichte über die Fahnenschwinger-Vereinigung Luzern und Umgebung in Radio, TV und Zeitung
+---
+<h1 class="seiten-titel">{{ zeitungsartikel.titel }}</h1>
+<ul class="termine artikel">
+  {%- for a in zeitungsartikel.artikel %}
+  <li><span class="datum">{{ a.datum }}</span><span><span class="quelle">{{ a.quelle }}</span><br>{% if a.datei or a.url %}<a href="{{ a.datei or a.url }}" target="_blank" rel="noopener">{{ a.titel }}</a>{% else %}{{ a.titel }}{% endif %}</span></li>
+  {%- endfor %}
+</ul>

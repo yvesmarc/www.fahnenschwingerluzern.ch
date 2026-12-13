@@ -1,0 +1,13 @@
+---
+layout: base.njk
+title: Programm
+description: Das ist unser jährliches Programm
+permalink: /termine/
+---
+<h1 class="seiten-titel">{{ termine.titel | upper }}</h1>
+{% if termine.pdf %}<p class="mitte"><a class="knopf" href="{{ termine.pdf }}" download>DOWNLOAD</a></p>{% endif %}
+<ul class="termine">
+  {% for t in termine.termine %}
+  <li><span class="datum">{{ t.datum }}</span><span class="anlass">{{ t.anlass }}</span></li>
+  {% endfor %}
+</ul>

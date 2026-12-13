@@ -1,0 +1,144 @@
+{
+  "gruppen": [
+    {
+      "titel": "Vorstand",
+      "personen": [
+        {
+          "name": "Stefan Fischer",
+          "funktion": "Präsident",
+          "foto": "/assets/img/mitglieder/stefan-fischer.jpg"
+        },
+        {
+          "name": "Christian Kuster",
+          "funktion": "Vize Präsident",
+          "foto": "/assets/img/mitglieder/christian-kuster.jpg"
+        },
+        {
+          "name": "Erwin Stadelmann",
+          "funktion": "Kassier",
+          "foto": "/assets/img/mitglieder/erwin-stadelmann.jpg"
+        },
+        {
+          "name": "Tiemo La Vigna",
+          "funktion": "Aktuar",
+          "foto": "/assets/img/mitglieder/tiemo-la-vigna.jpg"
+        },
+        {
+          "name": "Pascal Fischer",
+          "funktion": "Technischer Leiter",
+          "foto": "/assets/img/mitglieder/pascal-fischer.jpg"
+        }
+      ]
+    },
+    {
+      "titel": "Nebenamt",
+      "personen": [
+        {
+          "name": "Yves-Marc Häfliger",
+          "funktion": "Webdesign & Inhalte",
+          "foto": "/assets/img/mitglieder/yves-marc-haefliger.jpg"
+        }
+      ]
+    },
+    {
+      "titel": "Mitglieder",
+      "personen": [
+        {
+          "name": "Urs Fischer",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/urs-fischer.jpg"
+        },
+        {
+          "name": "Hans Lustenberger",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/hans-lustenberger.jpg"
+        },
+        {
+          "name": "Kurt von Känel",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/kurt-von-kaenel.jpg"
+        },
+        {
+          "name": "Franz Müller",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/franz-mueller.jpg"
+        },
+        {
+          "name": "Paul Scheuber",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/paul-scheuber.jpg"
+        },
+        {
+          "name": "Josef Risi",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/josef-risi.jpg"
+        },
+        {
+          "name": "Peter Scheuber",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/peter-scheuber.jpg"
+        },
+        {
+          "name": "Anton Waser",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/anton-waser.jpg"
+        },
+        {
+          "name": "Robby Nuber",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/robby-nuber.jpg"
+        },
+        {
+          "name": "Albert Gebistorf",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/albert-gebistorf.jpg"
+        },
+        {
+          "name": "Nino La Vigna",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/nino-la-vigna.jpg"
+        },
+        {
+          "name": "Caroline Lehmann",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/caroline-lehmann.jpg"
+        },
+        {
+          "name": "Markus Leisibach",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/markus-leisibach.jpg"
+        },
+        {
+          "name": "Rolf Birchler",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/rolf-birchler.jpg"
+        }
+      ]
+    },
+    {
+      "titel": "Probejahr",
+      "personen": [
+        {
+          "name": "Stephan Waser",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/kein-foto.png"
+        }
+      ]
+    },
+    {
+      "titel": "Jungfahnenschwinger",
+      "personen": [
+        {
+          "name": "Flavia Stadelmann",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/kein-foto.png"
+        },
+        {
+          "name": "Basil Stadelmann",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/kein-foto.png"
+        }
+      ]
+    }
+  ]
+}

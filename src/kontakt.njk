@@ -1,0 +1,23 @@
+---
+layout: base.njk
+title: Kontakt
+description: Kontaktiere uns über dieses Formular
+permalink: /kontakt/
+---
+<h1 class="seiten-titel">{{ kontakt.titel }}</h1>
+<div class="text zentriert">{{ kontakt.text | md | safe }}</div>
+<div class="kontakt">
+  <div class="karte">
+    <iframe title="Karte {{ kontakt.ort }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://maps.google.com/maps?q={{ kontakt.karte_suche | urlencode }}&z=15&output=embed"></iframe>
+    <p><strong>{{ kontakt.ort }},<br>{{ kontakt.adresse | replace("\n", ",<br>") | safe }}</strong></p>
+  </div>
+  <form class="formular" name="kontakt" method="POST" action="/danke/" data-netlify="true" netlify-honeypot="bot-feld">
+    <p class="versteckt"><label>Nicht ausfüllen: <input name="bot-feld"></label></p>
+    <label>Name *<input name="name" required autocomplete="name"></label>
+    <label>E-Mail *<input name="email" type="email" required autocomplete="email"></label>
+    <label>Betreff<input name="betreff"></label>
+    <label>Mitteilung *<textarea name="mitteilung" rows="6" required></textarea></label>
+    <button class="knopf" type="submit">Senden</button>
+  </form>
+</div>

@@ -1,0 +1,75 @@
+{
+  "titel": "Links",
+  "gruppen": [
+    {
+      "titel": "Jodlerverbände",
+      "links": [
+        {
+          "name": "Eidgenössischer Jodlerverband",
+          "url": "http://www.jodlerverband.ch"
+        },
+        {
+          "name": "Zentralschweizerischer Jodlerverband",
+          "url": "http://www.zsjv.ch"
+        },
+        {
+          "name": "Bernisch-Kantonaler Jodlerverband",
+          "url": "http://www.bkjv.ch"
+        },
+        {
+          "name": "Nordostschweizerischer Jodlerverband",
+          "url": "http://www.nosjv.ch"
+        },
+        {
+          "name": "Nordwestschweizer Jodlerverband",
+          "url": "http://www.nwsjv.ch/site/index.cfm"
+        },
+        {
+          "name": "Westschweizer Jodlerverband",
+          "url": "http://www.wsjv.ch"
+        }
+      ]
+    },
+    {
+      "titel": "Fahnenschwinger",
+      "links": [
+        {
+          "name": "Fahnenschwinger-Vereinigung der Nordwestschweiz",
+          "url": "http://www.fahnenschwingen-nwsjv.ch"
+        },
+        {
+          "name": "Alphornbläser und Fahnenschwinger-Vereinigung Uri",
+          "url": "http://www.urnerfahne.ch"
+        },
+        {
+          "name": "Alphornbläser + Fahnenschwinger Küssnacht",
+          "url": "https://www.alphorn-kuessnacht.ch/"
+        },
+        {
+          "name": "Fahnenschwinger-Vereinigung Berner Oberland",
+          "url": "http://fsv-beo.ch/"
+        },
+        {
+          "name": "Fahnenschwinger-Vereinigung Linthgebiet",
+          "url": "https://fvlg.clubdesk.com/"
+        },
+        {
+          "name": "Thurgauer Fahnenschwinger-Vereinigung",
+          "url": "https://www.thurgauerfahnenschwinger.com/uumlber-uns.html"
+        },
+        {
+          "name": "Fahnenschwinger Graubünden",
+          "url": "https://fahnenschwinger-gr.ch/"
+        },
+        {
+          "name": "Obwaldner Fahnenschwinger",
+          "url": "http://www.fahnenschwingerow.ch/"
+        },
+        {
+          "name": "Fahnenschwingergruppe Zug",
+          "url": "https://www.zugerjodler.ch/fahnen.html"
+        }
+      ]
+    }
+  ]
+}

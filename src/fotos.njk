@@ -1,0 +1,19 @@
+---
+title: Fotos | Fahnenschwinger Luzern
+description: Fotoalben der Fahnenschwinger-Vereinigung Luzern und Umgebung
+ueberschrift: Fotoalben
+---
+<ul class="karten">
+  {%- for a in collections.alben | sort(true, false, "data.datum") %}
+  <li class="karte-eintrag">
+    <a href="{{ a.url }}">
+      <img src="{{ a.data.titelbild or a.data.bilder[0] }}" alt="" loading="lazy">
+      <span class="karte-text">
+        <span class="beitrag-datum">{{ a.data.datum | datumDe }}</span>
+        <strong>{{ a.data.title }}</strong>
+        <span>{{ a.data.bilder | length }} Fotos</span>
+      </span>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>

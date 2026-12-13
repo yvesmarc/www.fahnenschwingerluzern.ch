@@ -1,0 +1,15 @@
+---
+title: Links | Fahnenschwinger Luzern
+description: Links zu Jodlerverbänden und Fahnenschwinger-Vereinigungen
+---
+<h1 class="seiten-titel">{{ links.titel }}</h1>
+{%- for g in links.gruppen %}
+<section class="link-gruppe">
+  {% if g.titel %}<h2>{{ g.titel }}</h2>{% endif %}
+  <ul>
+    {%- for l in g.links %}
+    <li><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a></li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

@@ -1,0 +1,18 @@
+---
+title: News | Fahnenschwinger Luzern
+description: Neuigkeiten der Fahnenschwinger-Vereinigung Luzern und Umgebung
+ueberschrift: News
+---
+<ul class="karten">
+  {%- for p in collections.news | reverse %}
+  <li class="karte-eintrag">
+    <a href="{{ p.url }}">
+      {% if p.data.bild %}<img src="{{ p.data.bild }}" alt="" loading="lazy">{% endif %}
+      <span class="karte-text">
+        <span class="beitrag-datum">{{ p.date | datumDe }}</span>
+        <strong>{{ p.data.title }}</strong>
+      </span>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>

@@ -1,0 +1,20 @@
+---
+layout: base.njk
+title: Mitglieder & Vorstand
+description: Auflistung aller Mitglieder
+permalink: /vorstand/
+---
+{% for gruppe in mitglieder.gruppen %}
+<section class="gruppe">
+  <h2 class="seiten-titel">{{ gruppe.titel | upper }}</h2>
+  <ul class="personen">
+    {% for p in gruppe.personen %}
+    <li>
+      <img src="{{ p.foto or '/assets/img/mitglieder/kein-foto.png' }}" alt="{{ p.name }}" width="162" height="174" loading="lazy">
+      {% if p.funktion %}<span class="funktion">{{ p.funktion }}</span>{% endif %}
+      <span class="name">{{ p.name }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

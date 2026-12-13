@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+<article class="beitrag">
+  <p class="zurueck"><a href="/news/">← Alle News</a></p>
+  <h1 class="seiten-titel">{{ title }}</h1>
+  <p class="beitrag-datum">{{ page.date | datumDe }}</p>
+  <div class="text">
+{{ content | safe }}
+  </div>
+</article>

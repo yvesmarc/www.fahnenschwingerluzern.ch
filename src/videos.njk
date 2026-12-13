@@ -1,0 +1,14 @@
+---
+title: Videos | Fahnenschwinger Luzern
+description: Videos der Fahnenschwinger-Vereinigung Luzern und Umgebung
+---
+<h1 class="seiten-titel">{{ videos.titel }}</h1>
+{% if videos.text %}<div class="text mitte">{{ videos.text | md | safe }}</div>{% endif %}
+<ul class="videos">
+  {%- for v in videos.liste %}
+  <li>
+    <p>{{ v.titel }}</p>
+    <div class="video-rahmen"><iframe src="https://www.youtube-nocookie.com/embed/{{ v.youtube }}" title="{{ v.titel }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  </li>
+  {%- endfor %}
+</ul>

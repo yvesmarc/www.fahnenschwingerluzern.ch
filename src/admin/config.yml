@@ -1,0 +1,239 @@
+# Dashboard (Decap CMS) für fahnenschwingerluzern.ch
+# Änderungen im Dashboard werden im GitHub-Repository gespeichert und die Homepage
+# danach automatisch neu veröffentlicht.
+backend:
+  name: github
+  repo: BITTE-ANPASSEN/fahnenschwingerluzern   # wird beim Veröffentlichen gesetzt
+  branch: main
+  commit_messages:
+    create: "Neu: {{collection}} „{{slug}}“"
+    update: "Geändert: {{collection}} „{{slug}}“"
+    delete: "Gelöscht: {{collection}} „{{slug}}“"
+    uploadMedia: "Bild hochgeladen: {{path}}"
+    deleteMedia: "Bild gelöscht: {{path}}"
+
+# Zum lokalen Testen: "npx decap-server" starten, dann /admin/ öffnen
+local_backend: true
+
+locale: de
+site_url: https://www.fahnenschwingerluzern.ch
+display_url: https://www.fahnenschwingerluzern.ch
+logo_url: /assets/img/logo.jpg
+
+media_folder: src/assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  # ---------------------------------------------------------------- Seiten
+  - name: seiten
+    label: Seiten
+    label_singular: Seite
+    description: Texte und Bilder der einzelnen Seiten
+    editor: { preview: true }
+    files:
+      - { name: heimat, label: "Heimat (Startseite)", file: src/index.md, fields: &seitenfelder [
+          { name: title, label: "Titel (Browser-Tab)", widget: string },
+          { name: description, label: "Kurzbeschreibung für Google", widget: text, required: false },
+          { name: ueberschrift, label: "Überschrift auf der Seite", widget: string, required: false },
+          { name: klasse, label: "Text zentrieren?", widget: select, required: false, options: [ { label: "Ja, zentriert", value: zentriert }, { label: "Nein, linksbündig", value: "" } ] },
+          { name: body, label: "Inhalt", widget: markdown }
+        ] }
+      - { name: verein, label: "Öber üs", file: src/verein.md, fields: *seitenfelder }
+      - { name: geschichte, label: "Geschichte", file: src/geschichte.md, fields: *seitenfelder }
+      - { name: schwuenge, label: "Schwüng", file: src/schwuenge.md, fields: *seitenfelder }
+      - { name: vereinsuebung, label: "Vereinsüebig", file: src/vereinsuebung.md, fields: *seitenfelder }
+      - { name: flagswinging, label: "Flagswinging", file: src/flagswinging.md, fields: *seitenfelder }
+      - { name: sponsoring, label: "Sponsoring & Gönner", file: src/sponsoring.md, fields: *seitenfelder }
+
+  # ---------------------------------------------------------------- News
+  - name: news
+    label: News
+    label_singular: News-Beitrag
+    description: Neuigkeiten. Der neueste Beitrag erscheint zuoberst.
+    folder: src/news
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: { fields: [date, title], default: { field: date, direction: descending } }
+    summary: "{{date | date('DD.MM.YYYY')}} – {{title}}"
+    editor: { preview: true }
+    fields:
+      - { name: title, label: "Titel", widget: string }
+      - { name: date, label: "Datum", widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, picker_utc: true }
+      - { name: bild, label: "Vorschaubild für die News-Übersicht", widget: image, required: false }
+      - { name: body, label: "Text", widget: markdown }
+
+  # ---------------------------------------------------------------- Fotoalben
+  - name: fotos
+    label: Fotoalben
+    label_singular: Fotoalbum
+    description: Fotoalben. Das neueste Album erscheint zuoberst.
+    folder: src/fotos
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: { fields: [datum, title], default: { field: datum, direction: descending } }
+    summary: "{{datum | date('DD.MM.YYYY')}} – {{title}}"
+    media_folder: "/src/assets/img/alben/{{slug}}"
+    public_folder: "/assets/img/alben/{{slug}}"
+    fields:
+      - { name: title, label: "Titel", widget: string }
+      - { name: datum, label: "Datum", widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, picker_utc: true }
+      - { name: titelbild, label: "Titelbild (für die Übersicht)", widget: image, required: false, hint: "Leer lassen, dann wird das erste Foto genommen." }
+      - { name: bilder, label: "Fotos", label_singular: Foto, widget: list, field: { name: bild, label: "Foto", widget: image }, hint: "Mehrere Fotos: jeweils auf + Foto klicken. Reihenfolge per Ziehen ändern." }
+      - { name: body, label: "Text über dem Album", widget: markdown, required: false }
+
+  # ---------------------------------------------------------------- Medien
+  - name: medien
+    label: Videos, Links, Zeitung
+    files:
+      - name: videos
+        label: Videos
+        file: src/_data/videos.json
+        fields:
+          - { name: titel, label: "Überschrift", widget: string }
+          - { name: text, label: "Text", widget: markdown, required: false }
+          - name: liste
+            label: Videos
+            label_singular: Video
+            widget: list
+            summary: "{{fields.titel}}"
+            fields:
+              - { name: titel, label: "Titel", widget: string }
+              - { name: youtube, label: "YouTube-Video-ID", widget: string, hint: "Die 11 Zeichen nach watch?v= in der YouTube-Adresse, z.B. 7tYe6b6KRUY" }
+      - name: links
+        label: Links
+        file: src/_data/links.json
+        fields:
+          - { name: titel, label: "Überschrift", widget: string }
+          - name: gruppen
+            label: Gruppen
+            label_singular: Gruppe
+            widget: list
+            summary: "{{fields.titel}}"
+            fields:
+              - { name: titel, label: "Gruppe", widget: string, required: false }
+              - name: links
+                label: Links
+                label_singular: Link
+                widget: list
+                summary: "{{fields.name}}"
+                fields:
+                  - { name: name, label: "Name", widget: string }
+                  - { name: url, label: "Adresse", widget: string, hint: "z.B. https://www.zsjv.ch" }
+      - name: zeitungsartikel
+        label: Radio, TV, Zeitung
+        file: src/_data/zeitungsartikel.json
+        fields:
+          - { name: titel, label: "Überschrift", widget: string }
+          - name: artikel
+            label: Berichte
+            label_singular: Bericht
+            widget: list
+            summary: "{{fields.datum}} – {{fields.titel}}"
+            fields:
+              - { name: datum, label: "Datum", widget: string, hint: "z.B. 28.09.2018" }
+              - { name: quelle, label: "Zeitung / Sender", widget: string }
+              - { name: titel, label: "Titel", widget: string }
+              - { name: url, label: "Link zum Bericht", widget: string, required: false }
+              - { name: datei, label: "oder PDF hochladen", widget: file, required: false, hint: "Wenn ein PDF hochgeladen ist, wird dieses statt des Links geöffnet." }
+
+  # ---------------------------------------------------------------- Programm
+  - name: programm
+    label: Programm
+    description: Jahresprogramm mit allen Anlässen
+    files:
+      - name: termine
+        label: Jahresprogramm
+        file: src/_data/termine.json
+        fields:
+          - { name: titel, label: "Titel", widget: string, hint: "z.B. Jahresprogramm 2027" }
+          - { name: pdf, label: "PDF zum Herunterladen", widget: file, required: false, hint: "Wenn ein PDF hochgeladen ist, erscheint der Knopf DOWNLOAD." }
+          - name: termine
+            label: Anlässe
+            label_singular: Anlass
+            widget: list
+            summary: "{{fields.datum}} – {{fields.anlass}}"
+            fields:
+              - { name: datum, label: "Datum", widget: string, hint: "z.B. 27. Januar oder 13. - 14. März" }
+              - { name: anlass, label: "Anlass", widget: string }
+
+  # ---------------------------------------------------------------- Mitglieder
+  - name: mitglieder
+    label: Mitglieder & Vorstand
+    files:
+      - name: liste
+        label: Mitgliederliste
+        file: src/_data/mitglieder.json
+        fields:
+          - name: gruppen
+            label: Gruppen
+            label_singular: Gruppe
+            widget: list
+            summary: "{{fields.titel}}"
+            fields:
+              - { name: titel, label: "Gruppe", widget: string, hint: "z.B. Vorstand, Mitglieder, Probejahr" }
+              - name: personen
+                label: Personen
+                label_singular: Person
+                widget: list
+                summary: "{{fields.name}} {{fields.funktion}}"
+                fields:
+                  - { name: name, label: "Name", widget: string }
+                  - { name: funktion, label: "Funktion", widget: string, required: false, hint: "z.B. Präsident" }
+                  - { name: foto, label: "Foto", widget: image, required: false, hint: "Hochformat, ca. 324 × 348 Pixel. Ohne Foto wird ein Platzhalter gezeigt." }
+
+  # ---------------------------------------------------------------- Kontakt
+  - name: kontakt
+    label: Kontakt
+    files:
+      - name: kontakt
+        label: Kontaktseite
+        file: src/_data/kontakt.json
+        fields:
+          - { name: titel, label: "Überschrift", widget: string }
+          - { name: text, label: "Text", widget: text }
+          - { name: ort, label: "Ort (Name)", widget: string }
+          - { name: adresse, label: "Adresse", widget: text }
+          - { name: karte_suche, label: "Adresse für die Karte", widget: string }
+          - { name: danke, label: "Text nach dem Absenden", widget: string }
+
+  # ---------------------------------------------------------------- Einstellungen
+  - name: einstellungen
+    label: Einstellungen
+    description: Kopfzeile, Logo, Hintergrund, Musik, Menü
+    files:
+      - name: site
+        label: Allgemein
+        file: src/_data/site.json
+        fields:
+          - { name: titel_zeile1, label: "Titel Zeile 1", widget: string }
+          - { name: titel_zeile2, label: "Titel Zeile 2", widget: string }
+          - { name: kurzname, label: "Kurzname (Browser-Tab)", widget: string }
+          - { name: url, label: "Adresse der Homepage", widget: string }
+          - { name: beschreibung, label: "Beschreibung für Google", widget: text }
+          - { name: email, label: "E-Mail (Fusszeile)", widget: string }
+          - { name: logo, label: "Logo", widget: image }
+          - { name: hintergrund, label: "Hintergrundbild", widget: image }
+          - { name: teilen_bild, label: "Bild beim Teilen (WhatsApp, Facebook)", widget: image }
+          - { name: musik, label: "Musik (MP3, optional)", widget: file, required: false }
+          - { name: musik_titel, label: "Titel der Musik", widget: string, required: false }
+          - { name: copyright, label: "Copyright-Text", widget: string }
+          - name: navigation
+            label: Menü
+            label_singular: Menüpunkt
+            widget: list
+            summary: "{{fields.titel}}"
+            fields:
+              - { name: titel, label: "Titel", widget: string }
+              - { name: link, label: "Link", widget: string, hint: "z.B. /termine/" }
+              - name: unterseiten
+                label: Untermenü
+                label_singular: Unterpunkt
+                widget: list
+                required: false
+                fields:
+                  - { name: titel, label: "Titel", widget: string }
+                  - { name: link, label: "Link", widget: string }

@@ -1,0 +1,90 @@
+{
+  "titel_zeile1": "Fahnenschwinger-Vereinigung",
+  "titel_zeile2": "Luzern und Umgebung",
+  "kurzname": "Fahnenschwinger Luzern",
+  "url": "https://www.fahnenschwingerluzern.ch",
+  "beschreibung": "Wir sind eine gesellige Gruppe von Fahnenschwingern. 1 mal pro Woche üben wir. Jeweils am Mittwochabend von 18:30 bis 20:00 Uhr, in der Turnhalle Chärnsmatt in Rothenburg. Kommt vorbei, wir freuen uns!",
+  "email": "fahnenschwingerluzern@bluewin.ch",
+  "logo": "/assets/img/logo.jpg",
+  "hintergrund": "/assets/img/hintergrund.jpg",
+  "teilen_bild": "/assets/img/vereinsbild.jpg",
+  "musik": "/assets/audio/aelplerroeschti.mp3",
+  "musik_titel": "Älplerröschti (Schottisch)",
+  "copyright": "© Copyright by Fahnenschwingerluzern.ch",
+  "navigation": [
+    {
+      "titel": "Heimat",
+      "link": "/"
+    },
+    {
+      "titel": "News",
+      "link": "/news/"
+    },
+    {
+      "titel": "Programm",
+      "link": "/termine/"
+    },
+    {
+      "titel": "Öber üs",
+      "link": "/verein/",
+      "unterseiten": [
+        {
+          "titel": "Mitglieder & Vorstand",
+          "link": "/vorstand/"
+        },
+        {
+          "titel": "Geschichte",
+          "link": "/geschichte/"
+        },
+        {
+          "titel": "Sponsoring & Gönner",
+          "link": "/sponsoring/"
+        }
+      ]
+    },
+    {
+      "titel": "Schwüng",
+      "link": "/schwuenge/"
+    },
+    {
+      "titel": "Vereinsüebig",
+      "link": "/vereinsuebung/"
+    },
+    {
+      "titel": "Flagswinging",
+      "link": "/flagswinging/"
+    },
+    {
+      "titel": "Medie",
+      "link": "/fotos/",
+      "unterseiten": [
+        {
+          "titel": "Fotoalben",
+          "link": "/fotos/"
+        },
+        {
+          "titel": "Videos",
+          "link": "/videos/"
+        },
+        {
+          "titel": "Radio, TV, Zeitung",
+          "link": "/zeitungsartikel/"
+        }
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "link": "/kontakt/",
+      "unterseiten": [
+        {
+          "titel": "Kontakt",
+          "link": "/kontakt/"
+        },
+        {
+          "titel": "Links",
+          "link": "/links/"
+        }
+      ]
+    }
+  ]
+}

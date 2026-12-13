@@ -1,0 +1,37 @@
+---
+layout: base.njk
+---
+<p class="zurueck"><a href="/fotos/">← Alle Fotoalben</a></p>
+<h1 class="seiten-titel">{{ title }}</h1>
+<p class="beitrag-datum">{{ datum | datumDe }} · {{ bilder | length }} Fotos</p>
+{% if content | trim %}<div class="text mitte">{{ content | safe }}</div>{% endif %}
+<ul class="galerie">
+  {%- for b in bilder %}
+  <li><a href="{{ b }}" data-galerie><img src="{{ b }}" alt="{{ title }}, Foto {{ loop.index }}" loading="lazy" decoding="async"></a></li>
+  {%- endfor %}
+</ul>
+<div class="lightbox" hidden>
+  <button class="lb-zu" aria-label="Schliessen">×</button>
+  <button class="lb-zurueck" aria-label="Vorheriges Foto">‹</button>
+  <img alt="">
+  <button class="lb-weiter" aria-label="Nächstes Foto">›</button>
+</div>
+<script>
+(() => {
+  const links = [...document.querySelectorAll("[data-galerie]")];
+  const lb = document.querySelector(".lightbox"), img = lb.querySelector("img");
+  let i = 0;
+  const zeige = n => { i = (n + links.length) % links.length; img.src = links[i].href; img.alt = links[i].querySelector("img").alt; lb.hidden = false; };
+  links.forEach((a, n) => a.addEventListener("click", e => { e.preventDefault(); zeige(n); }));
+  lb.querySelector(".lb-zu").onclick = () => lb.hidden = true;
+  lb.querySelector(".lb-zurueck").onclick = () => zeige(i - 1);
+  lb.querySelector(".lb-weiter").onclick = () => zeige(i + 1);
+  lb.addEventListener("click", e => { if (e.target === lb) lb.hidden = true; });
+  document.addEventListener("keydown", e => {
+    if (lb.hidden) return;
+    if (e.key === "Escape") lb.hidden = true;
+    if (e.key === "ArrowLeft") zeige(i - 1);
+    if (e.key === "ArrowRight") zeige(i + 1);
+  });
+})();
+</script>
