@@ -53,6 +53,8 @@ collections:
       - { name: vereinsuebung, label: "Vereinsüebig", file: src/vereinsuebung.md, fields: *seitenfelder }
       - { name: flagswinging, label: "Flagswinging", file: src/flagswinging.md, fields: *seitenfelder }
       - { name: sponsoring, label: "Sponsoring & Gönner", file: src/sponsoring.md, fields: *seitenfelder }
+      - { name: impressum, label: "Impressum", file: src/impressum.md, fields: *seitenfelder }
+      - { name: datenschutz, label: "Datenschutz & Cookies", file: src/datenschutz.md, fields: *seitenfelder }
 
   # ---------------------------------------------------------------- News
   - name: news

@@ -208,3 +208,9 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
   .held-knoepfe{grid-column:2;grid-row:1 / 4;align-self:center}
 }
 @media (max-width:640px){.held{padding-top:0}.held-inhalt{padding:1.4rem 1.25rem 2rem}}
+.karte-platz{height:340px;border-radius:12px;background:#ece8e4 url(/assets/img/hintergrund.jpg) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;text-align:center;padding:1rem;position:relative}
+.karte-platz::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.82);border-radius:12px}
+.karte-platz>*{position:relative}
+.karte-platz small{color:var(--grau)}
+.fuss-copy a{color:#ccc}
+.hinweis{font-size:.85rem;color:var(--grau);margin:0 0 1rem}
