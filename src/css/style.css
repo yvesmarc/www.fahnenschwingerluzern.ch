@@ -222,10 +222,10 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
 .seiten-figur{display:none}
 .inhalt,.fuss{position:relative;z-index:1}
 @media (min-width:1180px) and (min-aspect-ratio:3/2){
-  :root{--figur:calc(100vh * 0.5622)}
-  .seiten-figur{display:block;position:fixed;top:0;right:0;height:100vh;width:auto;z-index:30;pointer-events:none}
-  body{padding-right:calc(var(--figur) - 90px)}
-  .fuss{margin-right:calc(90px - var(--figur));padding-right:calc(var(--figur) - 90px)}
+  :root{--figur:calc(96vh * 0.5703);--figur-rand:2.5vw}
+  .seiten-figur{display:block;position:fixed;top:2vh;right:var(--figur-rand);height:96vh;width:auto;z-index:30;pointer-events:none}
+  body{padding-right:calc(var(--figur) + var(--figur-rand) - 110px)}
+  .fuss{margin-right:calc(110px - var(--figur) - var(--figur-rand));padding-right:calc(var(--figur) + var(--figur-rand) - 110px)}
   .kopf{border-top:0}
 }
 
