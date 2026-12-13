@@ -393,3 +393,4 @@ body.intro-offen{overflow:hidden}
 @media (max-width:600px){.festgruss{padding-top:110px}.kugel svg{width:44px;height:52px}.kugel:nth-child(2),.kugel:nth-child(3){display:none}}
 @media (prefers-reduced-motion:reduce){.kugel,.kugel.wackeln{animation:none}}
 .festgruss .knopf-hell{color:#fff;border-color:#fff;background:transparent}.festgruss .knopf-hell:hover{background:#fff;color:var(--rot)}
+.festgruss{width:calc(100% - 2.5rem);max-width:calc(var(--breite) - 2.5rem);margin:2rem auto 0;box-sizing:border-box}
