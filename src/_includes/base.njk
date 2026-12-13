@@ -38,7 +38,7 @@
           <ul>
             {% for item in site.navigation %}
             <li class="{% if item.unterseiten %}hat-unter{% endif %}">
-              <a href="{{ item.link }}"{% if item.link | istAktiv(page.url) %} aria-current="page"{% endif %}>{{ item.titel }}</a>
+              {% set aktiv = item.link | istAktiv(page.url) %}{% for u in item.unterseiten %}{% if u.link | istAktiv(page.url) %}{% set aktiv = true %}{% endif %}{% endfor %}<a href="{{ item.link }}"{% if aktiv %} aria-current="page"{% endif %}>{{ item.titel }}</a>
               {% if item.unterseiten %}
               <ul>
                 {% for u in item.unterseiten %}<li><a href="{{ u.link }}"{% if u.link | istAktiv(page.url) %} aria-current="page"{% endif %}>{{ u.titel }}</a></li>{% endfor %}

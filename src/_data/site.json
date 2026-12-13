@@ -43,19 +43,25 @@
       ]
     },
     {
-      "titel": "Schwüng",
-      "link": "/schwuenge/"
+      "titel": "Fahnenschwingen",
+      "link": "/schwuenge/",
+      "unterseiten": [
+        {
+          "titel": "Schwüng",
+          "link": "/schwuenge/"
+        },
+        {
+          "titel": "Vereinsüebig",
+          "link": "/vereinsuebung/"
+        },
+        {
+          "titel": "Flagswinging",
+          "link": "/flagswinging/"
+        }
+      ]
     },
     {
-      "titel": "Vereinsüebig",
-      "link": "/vereinsuebung/"
-    },
-    {
-      "titel": "Flagswinging",
-      "link": "/flagswinging/"
-    },
-    {
-      "titel": "Medie",
+      "titel": "Medien",
       "link": "/videos/",
       "unterseiten": [
         {

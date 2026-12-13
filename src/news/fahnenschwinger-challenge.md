@@ -13,7 +13,9 @@ Fahnenschwingergruppe Wolfenschiessen
 
 für die Fahnenschwinger-Challenge gerade richtig.
 
-Auf unserer [**Youtube**](https://www.youtube.com/channel/UCG8MYbliwrmowzQOAKQ4ZYA) Seite seht ihr die Antwort an die Wolfenschiesser.
+Hier seht ihr unsere Antwort an die Wolfenschiesser:
+
+<div class="video-rahmen"><iframe src="https://www.youtube-nocookie.com/embed/69MEs-FNQo0" title="CHALLENGE der Fahnenschwinger Luzern und Umgebung" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 
 Wir Nominieren die Fahnenschwingergruppe Graubünden und sind jetzt schon gespannt auf deren Film.
 

@@ -2,6 +2,20 @@
   "titel": "Radio, TV, Zeitung",
   "artikel": [
     {
+      "datum": "22.04.2026",
+      "quelle": "Tele 1",
+      "titel": "Kultur: Heimatabend der Luzerner Fahnenschwinger",
+      "url": "https://www.tele1.ch/sendungen/kultur/play/185674213",
+      "datei": ""
+    },
+    {
+      "datum": "05.05.2019",
+      "quelle": "Bote der Urschweiz",
+      "titel": "Heimatabend der Fahnenschwinger-Vereinigung in Emmenbrücke: Querschnitt durch die Schweizer Folklore",
+      "url": "https://www.bote.ch/nachrichten/zentralschweiz/heimatabend-der-fahnenschwinger-vereinigung-in-emmenbruecke-querschnitt-durch-die-schweizer-folklore-art-1171956",
+      "datei": ""
+    },
+    {
       "datum": "28.09.2018",
       "quelle": "Luzerner Zeitung",
       "titel": "Christa Rigozzi und ein Pfarrer eröffnen das Bürgenstock-Resort",
@@ -30,10 +44,17 @@
       "datei": ""
     },
     {
+      "datum": "11.04.2018",
+      "quelle": "Luzerner Zeitung",
+      "titel": "Mit wehenden Fahnen in die Erholung",
+      "url": "https://www.luzernerzeitung.ch/zentralschweiz/gesundheit-mit-wehenden-fahnen-in-die-erholung-ld.92833",
+      "datei": ""
+    },
+    {
       "datum": "07.06.2015",
       "quelle": "SRF Musikwelle",
       "titel": "Brunch: Stefan Fischer schwingt die Fahne, wie kaum ein anderer",
-      "url": "https://www.srf.ch/sendungen/srf-musikwelle-brunch/stefan-fischer-schwingt-die-fahne-wie-kaum-ein-anderer",
+      "url": "https://www.srf.ch/audio/srf-musikwelle-brunch/stefan-fischer-schwingt-die-fahne-wie-kaum-ein-anderer?id=fdc81241-401a-4032-8382-9406a1469e9b",
       "datei": ""
     },
     {
