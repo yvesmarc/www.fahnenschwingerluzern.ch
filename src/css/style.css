@@ -196,29 +196,31 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
   .held-inhalt{padding:1.4rem 1.25rem 2rem}
   .held h1{font-size:2.6rem}
 }
-/* Titelbild ganz zeigen, Text darunter */
-.held{display:block;min-height:0;background:#1a1a1a;padding:0}
-.held::before{display:none}
-.held-bild{display:block;width:100%;max-width:1400px;height:auto;margin:0 auto}
-.held-inhalt{padding:2rem 1.25rem 4rem}
-.held h1{font-size:clamp(2.4rem,5vw,3.6rem);text-shadow:none}
-@media (min-width:981px){
-  .held-inhalt{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto auto;column-gap:2rem;align-items:end}
-  .held-vorzeile,.held h1,.held-text{grid-column:1}
-  .held-knoepfe{grid-column:2;grid-row:1 / 4;align-self:center}
-}
-@media (max-width:640px){.held{padding-top:0}.held-inhalt{padding:1.4rem 1.25rem 2rem}}
 .karte-platz{height:340px;border-radius:12px;background:#ece8e4 url(/assets/img/hintergrund.jpg) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;text-align:center;padding:1rem;position:relative}
 .karte-platz::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.82);border-radius:12px}
 .karte-platz>*{position:relative}
 .karte-platz small{color:var(--grau)}
 .fuss-copy a{color:#ccc}
 .hinweis{font-size:.85rem;color:var(--grau);margin:0 0 1rem}
-/* Comic-Fahnenschwinger auf der Startseite */
-.inhalt.start{padding-bottom:0}
-.start-unten{position:relative;padding-bottom:4rem}
-.start-figur{position:absolute;right:max(1rem,calc((100vw - var(--breite))/2 - 120px));bottom:0;width:clamp(180px,20vw,300px);height:auto;pointer-events:none}
-@media (max-width:1180px){
-  .start-unten{padding-bottom:0;display:flex;flex-direction:column}
-  .start-figur{position:static;order:2;display:block;margin:2rem auto 0;width:200px}
+/* Startseite: Gruppenbild neben dem Willkommenstext */
+.held{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:2.5rem;align-items:center;max-width:var(--breite);margin:0 auto;padding:3rem 1.25rem 1rem;min-height:0;background:none;color:var(--text)}
+.held::before{display:none}
+.held-bild{grid-column:2;grid-row:1;display:block;width:100%;height:auto;border-radius:14px;box-shadow:var(--schatten);border:6px solid #fff}
+.held-inhalt{grid-column:1;grid-row:1;padding:0;max-width:none;position:static}
+.held h1{color:#141414;font-size:clamp(2.4rem,4.5vw,3.6rem);text-shadow:none;margin:.3rem 0 .8rem}
+.held-vorzeile{color:var(--rot)}
+.held-text{font-size:1.1rem}
+.knopf-hell{color:var(--rot);border-color:var(--rot)}
+.knopf-hell:hover{background:var(--rot);color:#fff;border-color:var(--rot)}
+.start-raster{margin-top:2.5rem}
+@media (max-width:860px){
+  .held{grid-template-columns:1fr;gap:1.5rem;padding-top:1.5rem}
+  .held-bild,.held-inhalt{grid-column:1}
+  .held-inhalt{grid-row:2}
 }
+/* Comic-Fahnenschwinger am rechten Rand, wie auf der alten Seite */
+.seiten-figur{position:fixed;right:-20px;bottom:0;width:clamp(260px,calc((100vw - var(--breite))/2 + 130px),560px);max-height:94vh;object-fit:contain;object-position:right bottom;height:auto;z-index:0;pointer-events:none}
+@media (min-width:1181px) and (max-width:1760px){:root{--breite:min(1120px,calc(100vw - 460px))}nav>ul{flex-wrap:nowrap}nav>ul>li>a{padding:.75rem .5rem;font-size:.9rem;white-space:nowrap}}
+.kopf{z-index:20}
+.inhalt,.fuss{position:relative;z-index:1}
+@media (max-width:1180px){.seiten-figur{display:none}}
