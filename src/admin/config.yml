@@ -222,6 +222,22 @@ collections:
           - { name: link, label: "Link des Knopfs", widget: string, required: false }
           - { name: linktext, label: "Text des Knopfs", widget: string, required: false }
 
+  # ---------------------------------------------------------------- Festtagsgruss
+  - name: festgruss
+    label: Festtagsgruss
+    description: Weihnachts- und Neujahrsgruss auf der Startseite
+    files:
+      - name: festgruss
+        label: Festtagsgruss
+        file: src/_data/festgruss.json
+        fields:
+          - { name: aktiv, label: "Gruss anzeigen", widget: boolean, default: true }
+          - { name: von, label: "Anzeigen ab", widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false }
+          - { name: bis, label: "Anzeigen bis und mit", widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false }
+          - { name: titel, label: "Titel", widget: string }
+          - { name: text, label: "Text", widget: text }
+          - { name: gruss, label: "Unterschrift", widget: string }
+
   # ---------------------------------------------------------------- Einstellungen
   - name: einstellungen
     label: Einstellungen

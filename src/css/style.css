@@ -366,3 +366,30 @@ body.intro-offen{overflow:hidden}
 .knopf-rand:hover{background:var(--rot);color:#fff}
 .archiv-jahr{margin:2rem 0 .8rem;font-size:1.5rem;color:var(--rot)}
 .archiv-intro a{font-weight:700}
+
+/* Festtagsgruss auf der Startseite */
+.festgruss{position:relative;overflow:hidden;margin:2rem 0 2.5rem;border-radius:18px;background:radial-gradient(120% 140% at 50% 0%,#d61f26 0%,#a70f16 55%,#7d0a10 100%);color:#fff;text-align:center;padding:120px 1.5rem 2.2rem;box-shadow:0 14px 40px rgba(167,15,22,.28)}
+.festgruss[hidden]{display:none}
+.festgruss::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.6px),radial-gradient(#ffd45c 1px,transparent 1.6px);background-size:46px 46px,71px 71px;background-position:0 0,23px 31px;opacity:.18;pointer-events:none}
+.festgruss-inhalt{position:relative;z-index:2;max-width:640px;margin:0 auto}
+.festgruss-vorzeile{margin:0 0 .3rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:#ffd45c}
+.festgruss h2{color:#fff;font-size:clamp(1.7rem,3.6vw,2.5rem);margin:0 0 .8rem;line-height:1.15}
+.festgruss p{margin:0 0 .9rem;line-height:1.6}
+.festgruss-gruss{font-style:italic;opacity:.9}
+.festgruss .knopf-hell{margin-top:.4rem}
+.feuerwerk{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.kugeln{position:absolute;inset:0 0 auto 0;height:0;z-index:4}
+.kugel{position:absolute;top:0;left:var(--x);transform:translateX(-50%);transform-origin:50% 0;background:none;border:0;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;animation:schaukeln 4.5s ease-in-out var(--d) infinite}
+.faden{display:block;width:2px;height:var(--l);background:linear-gradient(#ffd45c,#e8b93a)}
+.kugel svg{display:block;margin-top:-2px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.3));transition:transform .2s}
+.kugel:hover svg{transform:scale(1.08)}
+.kappe{fill:#e8b93a}
+.kugel-rot .ball{fill:#e3262e;stroke:#fff;stroke-width:2}
+.kugel-gold .ball{fill:#e8b93a;stroke:#fff3c4;stroke-width:2}
+.kugel-luzern .ball{fill:#fff;stroke:#fff;stroke-width:2}
+.kugel.wackeln{animation:wackeln .9s ease-out,schaukeln 4.5s ease-in-out .9s infinite}
+@keyframes schaukeln{0%,100%{transform:translateX(-50%) rotate(-4deg)}50%{transform:translateX(-50%) rotate(4deg)}}
+@keyframes wackeln{0%{transform:translateX(-50%) rotate(0)}20%{transform:translateX(-50%) rotate(-18deg)}45%{transform:translateX(-50%) rotate(13deg)}70%{transform:translateX(-50%) rotate(-7deg)}100%{transform:translateX(-50%) rotate(0)}}
+@media (max-width:600px){.festgruss{padding-top:110px}.kugel svg{width:44px;height:52px}.kugel:nth-child(2),.kugel:nth-child(3){display:none}}
+@media (prefers-reduced-motion:reduce){.kugel,.kugel.wackeln{animation:none}}
+.festgruss .knopf-hell{color:#fff;border-color:#fff;background:transparent}.festgruss .knopf-hell:hover{background:#fff;color:var(--rot)}

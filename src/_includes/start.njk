@@ -13,6 +13,84 @@ layout: base.njk
   </div>
 </section>
 
+{% if festgruss.aktiv %}
+<section class="festgruss" id="festgruss" data-von="{{ festgruss.von }}" data-bis="{{ festgruss.bis }}" hidden aria-label="Festtagsgruss">
+  <div class="kugeln" aria-hidden="true">
+    {% for k in [
+      {x: 8, l: 46, f: "rot", d: 0},
+      {x: 22, l: 78, f: "gold", d: 0.6},
+      {x: 74, l: 58, f: "luzern", d: 0.3},
+      {x: 90, l: 92, f: "rot", d: 0.9}
+    ] %}
+    <button type="button" class="kugel kugel-{{ k.f }}" style="--x:{{ k.x }}%;--l:{{ k.l }}px;--d:{{ k.d }}s" tabindex="-1">
+      <span class="faden"></span>
+      <svg viewBox="0 0 60 70" width="56" height="65">
+        <rect x="23" y="0" width="14" height="9" rx="2" class="kappe"/>
+        <circle cx="30" cy="38" r="27" class="ball"/>
+        {% if k.f == "rot" %}<path d="M26 24h8v10h10v8H34v10h-8V42H16v-8h10z" fill="#fff"/>{% elif k.f == "luzern" %}<path d="M3 38a27 27 0 0 1 54 0z" fill="#1f6fd1"/>{% else %}<path d="M30 20l4 10 11 1-8 7 3 11-10-6-10 6 3-11-8-7 11-1z" fill="#fff8d6"/>{% endif %}
+        <ellipse cx="20" cy="27" rx="6" ry="9" fill="#fff" opacity=".35" transform="rotate(30 20 27)"/>
+      </svg>
+    </button>
+    {% endfor %}
+  </div>
+  <canvas class="feuerwerk" aria-hidden="true"></canvas>
+  <div class="festgruss-inhalt">
+    <p class="festgruss-vorzeile">✦ Festtage 2026 ✦</p>
+    <h2>{{ festgruss.titel }}</h2>
+    <p>{{ festgruss.text }}</p>
+    <p class="festgruss-gruss">{{ festgruss.gruss }}</p>
+    <button type="button" class="knopf knopf-hell festgruss-knall">Böller zünden 🎆</button>
+  </div>
+</section>
+<script>
+(function () {
+  const box = document.getElementById('festgruss');
+  const heute = new Date();
+  if (heute < new Date(box.dataset.von + 'T00:00:00') || heute > new Date(box.dataset.bis + 'T23:59:59')) return;
+  box.hidden = false;
+  const ruhig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cv = box.querySelector('.feuerwerk'), cx = cv.getContext('2d');
+  let teile = [], laeuft = false;
+  const farben = ['#ffffff', '#ffd45c', '#ff4d4d', '#ffe9a8', '#7fb8ff'];
+  function groesse() { const r = box.getBoundingClientRect(); cv.width = r.width * devicePixelRatio; cv.height = r.height * devicePixelRatio; }
+  function knall(x, y) {
+    if (ruhig) return;
+    groesse();
+    const n = 70, f = farben[Math.floor(Math.random() * farben.length)];
+    for (let i = 0; i < n; i++) {
+      const w = Math.PI * 2 * i / n, v = 2 + Math.random() * 3.5;
+      teile.push({ x: x * devicePixelRatio, y: y * devicePixelRatio, vx: Math.cos(w) * v * devicePixelRatio, vy: Math.sin(w) * v * devicePixelRatio, a: 1, f: Math.random() < .3 ? '#fff' : f });
+    }
+    if (!laeuft) { laeuft = true; requestAnimationFrame(schritt); }
+  }
+  function schritt() {
+    cx.clearRect(0, 0, cv.width, cv.height);
+    teile = teile.filter(t => t.a > 0.02);
+    for (const t of teile) {
+      t.x += t.vx; t.y += t.vy; t.vy += 0.06 * devicePixelRatio; t.vx *= .985; t.vy *= .985; t.a *= .965;
+      cx.globalAlpha = t.a; cx.fillStyle = t.f; cx.beginPath(); cx.arc(t.x, t.y, 2.2 * devicePixelRatio, 0, 7); cx.fill();
+    }
+    if (teile.length) requestAnimationFrame(schritt); else { laeuft = false; cx.clearRect(0, 0, cv.width, cv.height); }
+  }
+  function salve() {
+    const r = box.getBoundingClientRect();
+    [[.25, .35, 0], [.7, .3, 350], [.5, .22, 700], [.85, .45, 1000], [.12, .5, 1250]].forEach(([fx, fy, t]) =>
+      setTimeout(() => knall(r.width * fx, r.height * fy), t));
+  }
+  box.querySelectorAll('.kugel').forEach(k => k.addEventListener('click', () => {
+    const r = box.getBoundingClientRect(), kr = k.getBoundingClientRect();
+    k.classList.remove('wackeln'); void k.offsetWidth; k.classList.add('wackeln');
+    knall(kr.left - r.left + kr.width / 2, kr.top - r.top + kr.height / 2);
+  }));
+  box.querySelector('.festgruss-knall').addEventListener('click', salve);
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { io.disconnect(); setTimeout(salve, 400); } }, { threshold: .5 });
+    io.observe(box);
+  }
+})();
+</script>
+{% endif %}
+
 {% if kacheln %}
 <div class="kacheln">
   {% for k in kacheln %}
