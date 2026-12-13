@@ -52,7 +52,7 @@
     </div>
   </header>
 
-  <main id="inhalt" class="inhalt {% if layout == 'start.njk' %}start{% else %}{{ klasse }}{% endif %}">
+  <main id="inhalt" class="inhalt seite-{{ page.fileSlug or "start" }} {% if layout == 'start.njk' %}start{% else %}{{ klasse }}{% endif %}">
     {{ content | safe }}
   </main>
 
