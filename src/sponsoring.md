@@ -1,5 +1,5 @@
 ---
-title: Sponsoring und Gönner | Fahnenschwinger Luzern
+title: Sponsoring und Gönner
 description: Unterstütze das Fahnenschwingen als Schweizer Kulturgut
 ueberschrift: Sponsoring und Gönner
 klasse: zentriert
