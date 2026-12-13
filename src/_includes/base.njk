@@ -18,37 +18,39 @@
   <style>.fuss{background-image:linear-gradient(rgba(20,20,20,.9),rgba(20,20,20,.94)),url("{{ site.hintergrund }}")}</style>
 </head>
 <body>
-  <img class="seiten-figur" src="/assets/img/schwinger-comic.png" alt="" width="620" height="1105">
+  <img class="seiten-figur" src="/assets/img/schwinger-comic.png" alt="" width="881" height="1570">
   <a class="skip" href="#inhalt">Weiter zum Hauptinhalt</a>
   <header class="kopf">
     <div class="kopf-zeile">
-      <a href="/" class="marke">
-        <img class="logo" src="{{ site.logo }}" alt="" width="92" height="92">
-        <span class="titel"><span>{{ site.titel_zeile1 }}</span><span>{{ site.titel_zeile2 }}</span></span>
-      </a>
-      {% if site.musik %}
-      <button class="musik" type="button" aria-label="Musik abspielen: {{ site.musik_titel }}" title="{{ site.musik_titel }}" aria-pressed="false">
-        <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-        <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
-      </button>
-      <audio src="{{ site.musik }}" preload="none"></audio>
-      {% endif %}
-      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="hauptmenu"><span aria-hidden="true">☰</span> Menü</button>
-    </div>
-    <nav aria-label="Website" id="hauptmenu">
-      <ul>
-        {% for item in site.navigation %}
-        <li class="{% if item.unterseiten %}hat-unter{% endif %}">
-          <a href="{{ item.link }}"{% if item.link | istAktiv(page.url) %} aria-current="page"{% endif %}>{{ item.titel }}</a>
-          {% if item.unterseiten %}
-          <ul>
-            {% for u in item.unterseiten %}<li><a href="{{ u.link }}"{% if u.link | istAktiv(page.url) %} aria-current="page"{% endif %}>{{ u.titel }}</a></li>{% endfor %}
-          </ul>
+      <a href="/" class="logo-link"><img class="logo" src="{{ site.logo }}" alt="Logo {{ site.titel_zeile1 }} {{ site.titel_zeile2 }}" width="270" height="270"></a>
+      <div class="kopf-rechts">
+        <div class="kopf-oben">
+          <a href="/" class="titel"><span>{{ site.titel_zeile1 }}</span><span>{{ site.titel_zeile2 }}</span></a>
+          {% if site.musik %}
+          <button class="musik" type="button" aria-label="Musik abspielen: {{ site.musik_titel }}" title="{{ site.musik_titel }}" aria-pressed="false">
+            <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+          </button>
+          <audio src="{{ site.musik }}" preload="none"></audio>
           {% endif %}
-        </li>
-        {% endfor %}
-      </ul>
-    </nav>
+          <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="hauptmenu"><span aria-hidden="true">☰</span> Menü</button>
+        </div>
+        <nav aria-label="Website" id="hauptmenu">
+          <ul>
+            {% for item in site.navigation %}
+            <li class="{% if item.unterseiten %}hat-unter{% endif %}">
+              <a href="{{ item.link }}"{% if item.link | istAktiv(page.url) %} aria-current="page"{% endif %}>{{ item.titel }}</a>
+              {% if item.unterseiten %}
+              <ul>
+                {% for u in item.unterseiten %}<li><a href="{{ u.link }}"{% if u.link | istAktiv(page.url) %} aria-current="page"{% endif %}>{{ u.titel }}</a></li>{% endfor %}
+              </ul>
+              {% endif %}
+            </li>
+            {% endfor %}
+          </ul>
+        </nav>
+      </div>
+    </div>
   </header>
 
   <main id="inhalt" class="inhalt {% if layout == 'start.njk' %}start{% else %}{{ klasse }}{% endif %}">

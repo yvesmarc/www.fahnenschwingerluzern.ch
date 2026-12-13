@@ -218,9 +218,48 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
   .held-bild,.held-inhalt{grid-column:1}
   .held-inhalt{grid-row:2}
 }
-/* Comic-Fahnenschwinger am rechten Rand, wie auf der alten Seite */
-.seiten-figur{position:fixed;right:-20px;bottom:0;width:clamp(260px,calc((100vw - var(--breite))/2 + 130px),560px);max-height:94vh;object-fit:contain;object-position:right bottom;height:auto;z-index:0;pointer-events:none}
-@media (min-width:1181px) and (max-width:1760px){:root{--breite:min(1120px,calc(100vw - 460px))}nav>ul{flex-wrap:nowrap}nav>ul>li>a{padding:.75rem .5rem;font-size:.9rem;white-space:nowrap}}
-.kopf{z-index:20}
+/* Comic-Fahnenschwinger oben rechts, über dem Menü */
+.seiten-figur{display:none}
 .inhalt,.fuss{position:relative;z-index:1}
-@media (max-width:1180px){.seiten-figur{display:none}}
+@media (min-width:1180px) and (min-aspect-ratio:3/2){
+  :root{--figur:calc(100vh * 0.5611)}
+  .seiten-figur{display:block;position:fixed;top:0;right:0;height:100vh;width:auto;z-index:30;pointer-events:none}
+  body{padding-right:calc(var(--figur) - 90px)}
+  .fuss{margin-right:calc(90px - var(--figur));padding-right:calc(var(--figur) - 90px)}
+  .kopf{border-top:0}
+}
+
+/* Kopf: grosses Logo, Menü als Knöpfe */
+.kopf{position:relative;background:transparent;box-shadow:none;border-top:6px solid var(--rot)}
+.kopf-zeile{max-width:var(--breite);margin:0 auto;padding:1.5rem 1.25rem 1rem;display:flex;align-items:center;gap:1.8rem}
+.logo-link{flex:none}
+.logo{width:clamp(150px,16vw,270px);height:auto;aspect-ratio:1;border:0;border-radius:50%;background:#fff;box-shadow:var(--schatten);display:block}
+.kopf-rechts{flex:1;min-width:0}
+.kopf-oben{display:flex;align-items:center;gap:1rem}
+.titel{font-family:"Overlock",sans-serif;font-weight:700;line-height:1.05;font-size:clamp(1.8rem,3.4vw,3.3rem);text-decoration:none;color:#141414;margin-right:auto}
+.titel span{display:block}
+.titel span+span{color:var(--rot);font-size:.92em}
+nav{background:none}
+nav>ul{max-width:none;margin:1.3rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.55rem}
+nav>ul>li>a{display:block;background:var(--rot);color:#fff;font-weight:700;font-size:.98rem;padding:.55rem 1.15rem;border-radius:999px;border:2px solid var(--rot);text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}
+nav>ul>li>a:hover,.hat-unter:hover>a{background:var(--rot-dunkel);border-color:var(--rot-dunkel);color:#fff}
+nav>ul>li>a[aria-current=page]{background:#fff;color:var(--rot);border-color:var(--rot)}
+.hat-unter>ul{top:100%;margin-top:0;border-radius:10px;padding:.5rem 0;border-top:6px solid transparent;background-clip:padding-box}
+@media (max-width:980px){
+  .kopf-zeile{gap:1rem;padding:1rem}
+  .logo{width:96px}
+  .titel{font-size:1.45rem}
+  nav{display:none}
+  .menu-offen nav{display:block}
+  nav>ul{flex-direction:column;align-items:flex-start;gap:.45rem;padding:0}
+  nav>ul>li>a{padding:.55rem 1.1rem}
+  .hat-unter>ul{display:flex;flex-wrap:wrap;gap:.4rem;position:static;box-shadow:none;background:none;border:0;padding:.45rem 0 0 .8rem;min-width:0}
+  .hat-unter>ul a{background:var(--rot-hell);color:var(--rot);border-radius:999px;padding:.35rem .9rem;font-weight:600}
+  .hat-unter>ul a:hover,.hat-unter>ul a[aria-current=page]{background:var(--rot);color:#fff}
+}
+@media (max-width:640px){
+  .kopf-zeile{flex-wrap:wrap}
+  .logo{width:76px}
+  .titel{font-size:1.15rem}
+  .kopf-rechts{flex-basis:calc(100% - 92px)}
+}
