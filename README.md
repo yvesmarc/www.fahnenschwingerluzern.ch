@@ -21,6 +21,8 @@ npm start          # Homepage auf http://localhost:8080
 npm run cms        # zusätzlich: Dashboard lokal unter http://localhost:8080/admin/
 ```
 
-## Veröffentlichen (geplant)
-GitHub-Repository + Netlify (gratis). Netlify baut die Seite bei jeder Änderung im
-Dashboard automatisch neu (`npm run build`, Ordner `_site`).
+## Veröffentlichung
+- Hosting: Netlify (Projekt `www-fahnenschwingerluzern-ch`), baut bei jedem Push auf `main` neu.
+- Domain: fahnenschwingerluzern.ch (registriert bei Swizzonic, Nameserver bei Netlify DNS).
+- Dashboard-Anmeldung: GitHub-OAuth-App „Fahnenschwinger Dashboard“, in Netlify unter Security › OAuth hinterlegt.
+- Kontaktformular: Netlify Forms (Formular `kontakt`).
