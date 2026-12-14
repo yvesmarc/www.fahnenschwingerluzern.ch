@@ -106,17 +106,17 @@
         {
           "name": "Ruth Bucheli",
           "foto": ""
+        },
+        {
+          "name": "Flavia Stadelmann",
+          "funktion": "",
+          "foto": "/assets/img/mitglieder/flavia-stadelmann.jpg"
         }
       ]
     },
     {
       "titel": "Jungfahnenschwinger",
       "personen": [
-        {
-          "name": "Flavia Stadelmann",
-          "funktion": "",
-          "foto": "/assets/img/mitglieder/kein-foto.png"
-        },
         {
           "name": "Basil Stadelmann",
           "funktion": "",
