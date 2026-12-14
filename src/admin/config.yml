@@ -164,6 +164,7 @@ collections:
             fields:
               - { name: datum, label: "Datum", widget: string, hint: "z.B. 27. Januar oder 13. - 14. März" }
               - { name: anlass, label: "Anlass", widget: string }
+              - { name: geaendert, label: "Geändert – Datum im gedruckten Programm", widget: string, required: false, hint: "Nur ausfüllen, wenn der Termin vom verschickten Programm abweicht, z.B. 6. März. Der Termin wird dann rot markiert." }
 
   # ---------------------------------------------------------------- Mitglieder
   - name: mitglieder

@@ -6,8 +6,12 @@ permalink: /termine/
 ---
 <h1 class="seiten-titel">{{ termine.titel | upper }}</h1>
 {% if termine.pdf %}<p class="mitte"><a class="knopf" href="{{ termine.pdf }}" download>DOWNLOAD</a></p>{% endif %}
+{% set aenderungen = termine.termine | selectattr("geaendert") | list %}
+{% if aenderungen.length %}
+<p class="termine-hinweis"><span class="geaendert-marke">Geändert</span> Diese Termine weichen vom Programm ab, das per Post verschickt wurde. Gültig ist die Angabe hier.</p>
+{% endif %}
 <ul class="termine">
   {% for t in termine.termine %}
-  <li><span class="datum">{{ t.datum }}</span><span class="anlass">{{ t.anlass }}</span></li>
+  <li{% if t.geaendert %} class="ist-geaendert"{% endif %}><span class="datum">{{ t.datum }}{% if t.geaendert %}<span class="geaendert-alt">bisher: {{ t.geaendert }}</span>{% endif %}</span><span class="anlass">{% if t.geaendert %}<span class="geaendert-marke">Geändert</span> {% endif %}{{ t.anlass }}</span></li>
   {% endfor %}
 </ul>
