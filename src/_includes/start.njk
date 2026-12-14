@@ -50,32 +50,55 @@ layout: base.njk
   box.hidden = false;
   const ruhig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cv = box.querySelector('.feuerwerk'), cx = cv.getContext('2d');
-  let teile = [], laeuft = false;
-  const farben = ['#ffffff', '#ffd45c', '#ff4d4d', '#ffe9a8', '#7fb8ff'];
-  function groesse() { const r = box.getBoundingClientRect(); cv.width = r.width * devicePixelRatio; cv.height = r.height * devicePixelRatio; }
+  let teile = [], raketen = [], laeuft = false, dpr = 1;
+  const farben = ['#ffffff', '#ffd45c', '#ff6b6b', '#ffe9a8', '#7fb8ff', '#b6ff9e'];
+  function groesse() {
+    const r = box.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.round(r.width * dpr), h = Math.round(r.height * dpr);
+    if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+  }
+  function start() { if (!laeuft) { laeuft = true; requestAnimationFrame(schritt); } }
   function knall(x, y) {
-    if (ruhig) return;
     groesse();
-    const n = 70, f = farben[Math.floor(Math.random() * farben.length)];
+    const n = 90, f = farben[Math.floor(Math.random() * farben.length)], f2 = farben[Math.floor(Math.random() * farben.length)];
     for (let i = 0; i < n; i++) {
-      const w = Math.PI * 2 * i / n, v = 2 + Math.random() * 3.5;
-      teile.push({ x: x * devicePixelRatio, y: y * devicePixelRatio, vx: Math.cos(w) * v * devicePixelRatio, vy: Math.sin(w) * v * devicePixelRatio, a: 1, f: Math.random() < .3 ? '#fff' : f });
+      const w = Math.PI * 2 * i / n + Math.random() * .1, v = 1.5 + Math.random() * 4.5;
+      teile.push({ x: x * dpr, y: y * dpr, vx: Math.cos(w) * v * dpr, vy: Math.sin(w) * v * dpr, a: 1, r: (2 + Math.random() * 2) * dpr, f: i % 3 ? f : f2 });
     }
-    if (!laeuft) { laeuft = true; requestAnimationFrame(schritt); }
+    start();
+  }
+  function rakete(x, y) {
+    groesse();
+    const r = box.getBoundingClientRect();
+    raketen.push({ x: x * dpr, y: r.height * dpr, zy: y * dpr, zx: x });
+    start();
   }
   function schritt() {
+    cx.globalCompositeOperation = 'source-over';
     cx.clearRect(0, 0, cv.width, cv.height);
-    teile = teile.filter(t => t.a > 0.02);
+    cx.globalCompositeOperation = 'lighter';
+    raketen = raketen.filter(k => {
+      k.y -= 9 * dpr;
+      cx.globalAlpha = 1; cx.fillStyle = '#ffe9a8';
+      cx.beginPath(); cx.arc(k.x, k.y, 3 * dpr, 0, 7); cx.fill();
+      cx.globalAlpha = .4; cx.fillRect(k.x - dpr, k.y, 2 * dpr, 26 * dpr);
+      if (k.y <= k.zy) { knall(k.zx, k.zy / dpr); return false; }
+      return true;
+    });
+    teile = teile.filter(t => t.a > 0.03);
     for (const t of teile) {
-      t.x += t.vx; t.y += t.vy; t.vy += 0.06 * devicePixelRatio; t.vx *= .985; t.vy *= .985; t.a *= .965;
-      cx.globalAlpha = t.a; cx.fillStyle = t.f; cx.beginPath(); cx.arc(t.x, t.y, 2.2 * devicePixelRatio, 0, 7); cx.fill();
+      t.x += t.vx; t.y += t.vy; t.vy += 0.05 * dpr; t.vx *= .98; t.vy *= .98; t.a *= .975;
+      cx.globalAlpha = t.a; cx.fillStyle = t.f;
+      cx.beginPath(); cx.arc(t.x, t.y, t.r, 0, 7); cx.fill();
+      cx.globalAlpha = t.a * .25; cx.beginPath(); cx.arc(t.x, t.y, t.r * 2.6, 0, 7); cx.fill();
     }
-    if (teile.length) requestAnimationFrame(schritt); else { laeuft = false; cx.clearRect(0, 0, cv.width, cv.height); }
+    if (teile.length || raketen.length) requestAnimationFrame(schritt);
+    else { laeuft = false; cx.clearRect(0, 0, cv.width, cv.height); }
   }
   function salve() {
     const r = box.getBoundingClientRect();
-    [[.25, .35, 0], [.7, .3, 350], [.5, .22, 700], [.85, .45, 1000], [.12, .5, 1250]].forEach(([fx, fy, t]) =>
-      setTimeout(() => knall(r.width * fx, r.height * fy), t));
+    [[.22, .3, 0], [.72, .25, 300], [.5, .18, 650], [.86, .4, 950], [.12, .45, 1200], [.4, .3, 1500], [.62, .38, 1750]].forEach(([fx, fy, t]) =>
+      setTimeout(() => rakete(r.width * fx, r.height * fy), t));
   }
   box.querySelectorAll('.kugel').forEach(k => k.addEventListener('click', () => {
     const r = box.getBoundingClientRect(), kr = k.getBoundingClientRect();
@@ -83,9 +106,16 @@ layout: base.njk
     knall(kr.left - r.left + kr.width / 2, kr.top - r.top + kr.height / 2);
   }));
   box.querySelector('.festgruss-knall').addEventListener('click', salve);
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { io.disconnect(); setTimeout(salve, 400); } }, { threshold: .5 });
+  if (!ruhig && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(e => {
+      if (!e[0].isIntersecting) return;
+      const intro = document.getElementById('intro');
+      if (intro && !intro.hidden) return;
+      io.disconnect(); setTimeout(salve, 400);
+    }, { threshold: .4 });
     io.observe(box);
+    const intro = document.getElementById('intro');
+    if (intro) new MutationObserver(() => { if (intro.hidden) { io.unobserve(box); io.observe(box); } }).observe(intro, { attributes: true, attributeFilter: ['hidden'] });
   }
 })();
 </script>
