@@ -222,13 +222,13 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
 .seiten-figur{display:none}
 .inhalt,.fuss{position:relative;z-index:1}
 @media (min-width:1180px) and (min-aspect-ratio:3/2){
-  :root{--figur:calc(116vh * 0.5703);--figur-rand:10vw;--figur-ueber:calc(var(--figur) * 0.44 + 3vw)}
+  :root{--figur:calc(116vh * 0.5703);--figur-ueber:calc(var(--figur) * 0.5);--figur-rand:max(5vw, calc((100vw - var(--breite) - var(--figur) + var(--figur-ueber)) / 2));--figur-rechts:calc(var(--figur) + var(--figur-rand) - var(--figur-ueber))}
   .seiten-figur{display:block;position:fixed;top:2vh;right:var(--figur-rand);height:116vh;width:auto;z-index:0;pointer-events:none}
-  body{padding-right:calc(var(--figur) + var(--figur-rand) - var(--figur-ueber))}
+  body{padding-left:var(--figur-rand);padding-right:var(--figur-rechts)}
   .kopf{position:relative;z-index:2}
-  .fuss{z-index:3;margin-right:calc(var(--figur-ueber) - var(--figur) - var(--figur-rand));padding-right:calc(var(--figur) + var(--figur-rand) - var(--figur-ueber))}
+  .fuss{z-index:3;margin-left:calc(-1 * var(--figur-rand));padding-left:var(--figur-rand);margin-right:calc(-1 * var(--figur-rechts));padding-right:var(--figur-rechts)}
   .kopf{border-top:0}
-  .fuss-band{margin-right:calc(var(--figur-ueber) - var(--figur) - var(--figur-rand));padding-right:calc(var(--figur) + var(--figur-rand) - var(--figur-ueber))}
+  .fuss-band{margin-left:calc(-1 * var(--figur-rand));padding-left:var(--figur-rand);margin-right:calc(-1 * var(--figur-rechts));padding-right:var(--figur-rechts)}
 }
 
 /* Kopf: grosses Logo, Menü als Knöpfe */
