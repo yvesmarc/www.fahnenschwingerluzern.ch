@@ -1,8 +1,10 @@
 {
   "aktiv": true,
-  "bild": "/assets/img/flyer-heimatabend-2027.webp",
-  "alt": "Flyer: Grosser Heimatabend, Samstag, 10. April 2027, Le Théâtre in Emmenbrücke. Türöffnung 19.00 Uhr, Konzertbeginn 20.00 Uhr, Eintritt 15 Franken.",
+  "bild": "/assets/img/news/programm-heimatabend-2027.webp",
+  "alt": "Programm Grosser Heimatabend, 66 Jahre Fahnenschwinger-Vereinigung Luzern und Umgebung: Samstag, 10. April 2027, Le Théâtre in Emmenbrücke, Türöffnung 19.00 Uhr, Konzert 20.00 Uhr. Mitwirkende: Echo vom Fuchseggä, Bürgerturner Jodler Luzern, Trachtengruppe Düdingen, Alphorngruppe Unterebersol, The Pipe and Drums of the Lucerne Caledonians und die Fahnenschwinger. Eintritt 15 Franken.",
   "bis": "2027-04-10",
   "link": "/news/heimatabend-2027-programm/",
-  "linktext": "Zum Programm"
+  "linktext": "Zum Programm",
+  "breite": 910,
+  "hoehe": 1287
 }

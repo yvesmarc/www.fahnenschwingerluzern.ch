@@ -125,7 +125,7 @@
   <div class="intro" id="intro" data-bis="{{ intro.bis }}" role="dialog" aria-modal="true" aria-label="Hinweis" hidden>
     <div class="intro-box">
       <button type="button" class="intro-zu" aria-label="Schliessen">×</button>
-      <img src="{{ intro.bild }}" alt="{{ intro.alt }}" width="1024" height="1536">
+      <img src="{{ intro.bild }}" alt="{{ intro.alt }}" width="{{ intro.breite or 1024 }}" height="{{ intro.hoehe or 1536 }}">
       <div class="intro-knoepfe">
         {% if intro.link %}<a class="knopf" href="{{ intro.link }}">{{ intro.linktext or "Mehr erfahren" }}</a>{% endif %}
         <button type="button" class="knopf knopf-hell intro-zu2">Zur Homepage</button>
