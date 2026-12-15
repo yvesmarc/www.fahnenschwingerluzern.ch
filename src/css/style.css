@@ -421,3 +421,4 @@ body.intro-offen{overflow:hidden}
 .uebung-text table{width:100%}
 .uebung-text th:nth-child(2),.uebung-text td:nth-child(2),.uebung-text th:nth-child(3),.uebung-text td:nth-child(3){text-align:center;white-space:nowrap}
 @media (min-width:760px){.uebung-teil{flex-direction:row;align-items:center;gap:2.5rem}.uebung-text{flex:1}.uebung-teil .shorts-rahmen{flex:0 0 260px;margin:0}}
+.uebung-text th:first-child{text-align:left}
