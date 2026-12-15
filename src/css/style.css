@@ -408,4 +408,4 @@ body.intro-offen{overflow:hidden}
 }
 /* Programm breiter */
 .termine,.termine-hinweis{max-width:1000px}
-@media (min-width:641px){.termine li{grid-template-columns:10rem 1fr}}
+@media (min-width:641px){.termine li{grid-template-columns:12.5rem 1fr;column-gap:2rem}}
