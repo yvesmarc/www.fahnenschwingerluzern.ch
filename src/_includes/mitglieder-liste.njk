@@ -1,8 +1,7 @@
 <div id="mitglieder">
----
 {% for gruppe in mitglieder.gruppen %}
 <section class="gruppe">
-  <h2 class="seiten-titel">{{ gruppe.titel | upper }}</h2>
+  <h2 class="seiten-titel">{{ gruppe.titel }}</h2>
   <ul class="personen">
     {% for p in gruppe.personen %}
     <li>

@@ -1,11 +1,11 @@
 ---
-title: "GROSSER HEIMATABEND"
+title: "Grosser Heimatabend"
 date: 2018-03-30
 bild: "/assets/img/news/grosser-heimatabend-2018-1.png"
 ---
-![GROSSER HEIMATABEND](/assets/img/news/grosser-heimatabend-2018-1.png)
+![Grosser Heimatabend](/assets/img/news/grosser-heimatabend-2018-1.png)
 
-![GROSSER HEIMATABEND](/assets/img/news/grosser-heimatabend-2018-2.png)
+![Grosser Heimatabend](/assets/img/news/grosser-heimatabend-2018-2.png)
 
 **56 JAHRE**
 
@@ -13,7 +13,7 @@ FAHNENSCHWEINGER-VEREINIGUNG
 
 LUZERN UND UMGEBUNG
 
-**GROSSER HEIMATABEND**
+**Grosser Heimatabend**
 
 ZENTRUM GERSAG IN EMMENBRÜCKE
 

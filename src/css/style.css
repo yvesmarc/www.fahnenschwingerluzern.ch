@@ -409,3 +409,6 @@ body.intro-offen{overflow:hidden}
 /* Programm breiter */
 .termine,.termine-hinweis{max-width:1000px}
 @media (min-width:641px){.termine li{grid-template-columns:12.5rem 1fr;column-gap:2rem}}
+/* Titel: Unterstrich so lang wie der Text */
+.seiten-titel{width:fit-content;max-width:100%;margin-left:auto;margin-right:auto}
+.seiten-titel::after{width:100%}

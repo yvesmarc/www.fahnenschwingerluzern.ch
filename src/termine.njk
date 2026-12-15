@@ -4,7 +4,7 @@ title: Programm
 description: Das ist unser jährliches Programm
 permalink: /termine/
 ---
-<h1 class="seiten-titel">{{ termine.titel | upper }}</h1>
+<h1 class="seiten-titel">{{ termine.titel }}</h1>
 {% if termine.pdf %}<p class="mitte"><a class="knopf" href="{{ termine.pdf }}" download>DOWNLOAD</a></p>{% endif %}
 {% set aenderungen = termine.termine | selectattr("geaendert") | list %}
 {% if aenderungen.length %}

@@ -1,7 +1,7 @@
 ---
 title: Geschichte
 description: Die Vergangenheit über das Fahnenschwingen
-ueberschrift: FAHNENSCHWINGEN – GESCHICHTE
+ueberschrift: Fahnenschwingen – Geschichte
 ---
 *»Lasst hören aus alter Zeit ... ! «*
 

@@ -1,9 +1,9 @@
 ---
-title: "ZYT FÖR FÖNDE"
+title: "Zyt för Fönde"
 date: 2018-01-01
 bild: "/assets/img/news/zyt-foer-foende-1.png"
 ---
-![ZYT FÖR FÖNDE](/assets/img/news/zyt-foer-foende-1.png)
+![Zyt för Fönde](/assets/img/news/zyt-foer-foende-1.png)
 
 **DIE ONLINE-ANMELDUNG IST AUFGESCHALTET**
 
@@ -15,9 +15,9 @@ AM 62. ZENTRALSCHWEIZERISCHEN JODLERFEST
 
 IN SCHÖTZ
 
-![ZYT FÖR FÖNDE](/assets/img/news/zyt-foer-foende-2.png)
+![Zyt för Fönde](/assets/img/news/zyt-foer-foende-2.png)
 
-**ZYT FÖR FÖNDE - unter diesem Motto laden wir dich ein, vom 22. bis 24. Juni 2018 am 62. Zentralschweizerischen**
+**Zyt för Fönde - unter diesem Motto laden wir dich ein, vom 22. bis 24. Juni 2018 am 62. Zentralschweizerischen**
 
 **Jodlerfest in Schötz teilzunehmen.**
 

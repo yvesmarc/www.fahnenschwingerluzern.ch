@@ -1,7 +1,7 @@
 ---
 title: Öber üs
 description: Fahnenschwinger Luzern und Umgebung
-ueberschrift: ÖBER ÜS
+ueberschrift: Öber üs
 ---
 Liebe Freunde des Fahnenschwingens,
 
