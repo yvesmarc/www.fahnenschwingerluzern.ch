@@ -401,3 +401,8 @@ body.intro-offen{overflow:hidden}
 .termine li.ist-geaendert{background:#fff4f4;margin:0 -1rem;padding-left:1rem;padding-right:1rem;border-radius:8px}
 .termine li.ist-geaendert .datum{color:var(--rot);font-weight:700}
 .geaendert-alt{display:block;font-size:.82rem;font-weight:400;color:#7a6f6a;text-decoration:line-through}
+/* roter Strich oben über die ganze Breite, auch hinter der grossen Figur */
+@media (min-width:1180px) and (min-aspect-ratio:3/2){
+  body::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--rot);z-index:5}
+  .kopf{border-top-color:transparent}
+}
