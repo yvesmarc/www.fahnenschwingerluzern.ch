@@ -415,3 +415,4 @@ body.intro-offen{overflow:hidden}
 #mitglieder .gruppe h2.seiten-titel{margin-left:auto;margin-right:auto;text-align:center}
 /* kurze Seiten: Fusszeile erst unterhalb des Bildschirms, damit der Fähndler ganz sichtbar bleibt */
 @media (min-width:1180px) and (min-aspect-ratio:3/2){.inhalt{min-height:calc(100vh - 200px)}}
+.termine.kurz li{grid-template-columns:6.6rem 1fr;column-gap:.7rem}.termine.kurz .anlass{font-size:.92em}
