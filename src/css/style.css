@@ -416,3 +416,4 @@ body.intro-offen{overflow:hidden}
 /* kurze Seiten: Fusszeile erst unterhalb des Bildschirms, damit der Fähndler ganz sichtbar bleibt */
 @media (min-width:1180px) and (min-aspect-ratio:3/2){.inhalt{min-height:calc(100vh - 200px)}}
 .termine.kurz li{grid-template-columns:6.6rem 1fr;column-gap:.7rem}.termine.kurz .anlass{font-size:.92em}
+.shorts-rahmen{position:relative;aspect-ratio:9/16;width:min(100%,320px);margin:1.2rem auto 2rem;background:#000;border-radius:12px;overflow:hidden}.shorts-rahmen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
