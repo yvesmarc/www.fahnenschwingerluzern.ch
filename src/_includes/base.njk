@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if title and page.url != "/" %}{{ title }} | {% endif %}{{ site.kurzname }}</title>
   <meta name="description" content="{{ description or site.beschreibung }}">
+  {% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
   <meta name="author" content="{{ site.kurzname }}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{% if title and page.url != '/' %}{{ title }} | {% endif %}{{ site.kurzname }}">
