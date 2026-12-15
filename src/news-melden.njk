@@ -18,7 +18,10 @@ eleventyExcludeFromCollections: true
   <label>Foto 1<input name="foto1" type="file" accept="image/*"></label>
   <label>Foto 2<input name="foto2" type="file" accept="image/*"></label>
   <label>Foto 3<input name="foto3" type="file" accept="image/*"></label>
-  <p class="hinweis">Die Fotos werden vor dem Senden automatisch verkleinert. Bitte nur Fotos schicken, mit denen die abgebildeten Personen einverstanden sind.</p>
+  <label>Foto 4<input name="foto4" type="file" accept="image/*"></label>
+  <label>Foto 5<input name="foto5" type="file" accept="image/*"></label>
+  <label>Link zu weiteren Fotos<input name="foto_link" type="url" inputmode="url" placeholder="z.B. Google-Fotos-Album oder WeTransfer"></label>
+  <p class="hinweis">Die Fotos werden vor dem Senden automatisch verkleinert. Für viele Fotos oder Originale bitte einen Link zu einem Album angeben. Bitte nur Fotos schicken, mit denen die abgebildeten Personen einverstanden sind.</p>
   <button class="knopf" type="submit">Senden</button>
   <p class="hinweis" id="news-status" aria-live="polite"></p>
 </form>
@@ -28,7 +31,7 @@ eleventyExcludeFromCollections: true
   function klein(file){return new Promise(res=>{
     if(!file||!file.type.startsWith('image/')) return res(file);
     const url=URL.createObjectURL(file), img=new Image();
-    img.onload=()=>{const max=1800, s=Math.min(1,max/Math.max(img.width,img.height));
+    img.onload=()=>{const max=1600, s=Math.min(1,max/Math.max(img.width,img.height));
       const c=document.createElement('canvas');c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);
       c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);
       c.toBlob(b=>res(b?new File([b],(file.name||'foto').replace(/\.[^.]+$/,'')+'.jpg',{type:'image/jpeg'}):file),'image/jpeg',0.82);};
@@ -36,7 +39,7 @@ eleventyExcludeFromCollections: true
   f.addEventListener('submit',async e=>{
     e.preventDefault();const k=f.querySelector('button');k.disabled=true;st.textContent='Fotos werden vorbereitet und gesendet …';
     try{const fd=new FormData(f);
-      for(const n of ['foto1','foto2','foto3']){const v=fd.get(n);if(v&&v.size){fd.set(n,await klein(v))}else{fd.delete(n)}}
+      for(const n of ['foto1','foto2','foto3','foto4','foto5']){const v=fd.get(n);if(v&&v.size){fd.set(n,await klein(v))}else{fd.delete(n)}}
       const r=await fetch('/',{method:'POST',body:fd});if(!r.ok)throw new Error(r.status);
       location.href='/danke/';
     }catch(err){st.textContent='Senden hat nicht geklappt. Bitte nochmals versuchen.';k.disabled=false;}
