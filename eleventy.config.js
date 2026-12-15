@@ -31,6 +31,20 @@ export default function (eleventyConfig) {
     !p.data.archiv && !((Date.now() - p.date.getTime()) > 2 * 365 * 24 * 3600 * 1000)));
   eleventyConfig.addFilter("newsArchiv", (liste) => (liste || []).filter(p =>
     p.data.archiv || (Date.now() - p.date.getTime()) > 2 * 365 * 24 * 3600 * 1000));
+  // News: alle Bilder aus dem Text holen, damit sie oben als Galerie stehen
+  eleventyConfig.addFilter("bilderAus", (html = "", titelbild) => {
+    const bilder = [];
+    const re = /<img\b[^>]*>/gi;
+    let text = String(html).replace(re, (tag) => {
+      const src = (tag.match(/src="([^"]+)"/) || [])[1];
+      const alt = (tag.match(/alt="([^"]*)"/) || [])[1] || "";
+      if (src && !bilder.some(b => b.src === src)) bilder.push({ src, alt });
+      return "";
+    });
+    text = text.replace(/<p>\s*(<a[^>]*>\s*<\/a>)?\s*<\/p>/gi, "").replace(/<a[^>]*>\s*<\/a>/gi, "");
+    if (titelbild && !bilder.some(b => b.src === titelbild)) bilder.unshift({ src: titelbild, alt: "" });
+    return { bilder, text };
+  });
   eleventyConfig.addFilter("jahr", (d) => d instanceof Date ? d.getFullYear() : "");
 
   eleventyConfig.addFilter("istAktiv", (link, url) =>

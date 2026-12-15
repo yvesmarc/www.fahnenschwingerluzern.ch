@@ -13,11 +13,9 @@ Am Samstag reiste die Fähndlerschar nach München und stimmte sich auf der Wies
 
 <img src="/assets/img/news/muenchen-2026-marienplatz.webp" alt="Das Schild der Fahnenschwinger-Vereinigung Luzern und Umgebung auf einem Leiterwagen vor dem Münchner Rathaus" loading="lazy">
 
-*Unser Erkennungszeichen mitten in München*
 
 <img src="/assets/img/news/muenchen-2026-umzug.webp" alt="Fähndler schwingen ihre Fahnen am Umzug in München" loading="lazy">
 
-*Prachtvolle Schwünge am Umzug*
 
 Auf dem Gruppenbild hinten von links: Peter Scheuber, Erwin Stadelmann, Christian Kuster, Nino la Vigna, Tiemo la Vigna, Stefan Fischer und Sepp Risi; vorne Martha Schmid und Markus Leisibach.
 
