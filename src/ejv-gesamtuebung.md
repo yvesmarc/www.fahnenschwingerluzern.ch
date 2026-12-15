@@ -4,7 +4,7 @@ description: Die Eidgenössische Gesamtübung Mürren des Eidgenössischen Jodle
 ueberschrift: EJV-Gesamtübung Mürren
 klasse: ""
 ---
-![Eidgenössischer Jodlerverband EJV](/assets/img/ejv-logo.png)
+<p class="logo-mitte"><img src="/assets/img/ejv-logo.png" alt="Eidgenössischer Jodlerverband EJV"></p>
 
 Die Gesamtübung des Eidgenössischen Jodlerverbandes (EJV) wurde im Auftrag der Fachkommission Fahnenschwingen 2025 für das Fahnenschwingerwochenende in Mürren erarbeitet. Beide Teile werden rechts und links geschwungen.
 
