@@ -406,3 +406,6 @@ body.intro-offen{overflow:hidden}
   body::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--rot);z-index:5}
   .kopf{border-top-color:transparent}
 }
+/* Programm breiter */
+.termine,.termine-hinweis{max-width:1000px}
+@media (min-width:641px){.termine li{grid-template-columns:10rem 1fr}}
