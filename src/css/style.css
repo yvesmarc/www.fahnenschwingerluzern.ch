@@ -222,7 +222,7 @@ nav>ul>li>a:hover,nav>ul>li>a[aria-current=page],.hat-unter:hover>a{background:v
 .seiten-figur{display:none}
 .inhalt,.fuss{position:relative;z-index:1}
 @media (min-width:1180px) and (min-aspect-ratio:3/2){
-  :root{--figur:calc(116vh * 0.5703);--figur-rand:7vw;--figur-ueber:calc(var(--figur) * 0.44)}
+  :root{--figur:calc(116vh * 0.5703);--figur-rand:10vw;--figur-ueber:calc(var(--figur) * 0.40)}
   .seiten-figur{display:block;position:fixed;top:2vh;right:var(--figur-rand);height:116vh;width:auto;z-index:0;pointer-events:none}
   body{padding-right:calc(var(--figur) + var(--figur-rand) - var(--figur-ueber))}
   .kopf{position:relative;z-index:2}
