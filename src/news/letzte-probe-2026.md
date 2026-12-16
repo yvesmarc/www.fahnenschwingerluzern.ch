@@ -1,7 +1,7 @@
 ---
 title: "Letzte Probe des Jahres mit Abschlussapéro"
 date: 2026-12-16
-bild: "/assets/img/news/uebungsabend-2026-14.webp"
+bild: "/assets/img/news/uebungsabend-2026-02.webp"
 ---
 ![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-01.webp)
 
