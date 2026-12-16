@@ -435,3 +435,4 @@ body.intro-offen{overflow:hidden}
 @media (max-width:640px){.galerie a{flex:1 1 calc(50% - .6rem)}.galerie-eins a{flex:1 1 100%}}
 @media (max-width:640px){.galerie a{flex:0 1 calc(50% - .3rem)}}
 .logo-mitte{text-align:center;margin:-.5rem 0 1.5rem}.logo-mitte img{width:90px;height:auto;display:inline-block}
+.emoji-flagge{width:1.05em;height:1.05em;vertical-align:-.15em;margin:0 .1em}

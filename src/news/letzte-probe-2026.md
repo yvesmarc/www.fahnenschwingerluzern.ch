@@ -39,7 +39,7 @@ Nach dem Training richtete unser Präsident Stef noch ein paar Worte an alle. Da
 
 *Es dauert nicht mehr lange und wir können die Tage von 2026 an einer Hand abzählen. Schon bald starten wir wieder in ein neues Jahr, das uns viel Frieden, Freude, Fröhlichkeit, treue Freunde und eine tip tope Gesundheit bescheren soll. Erlebt viele Momente an denen ihr Euch von Herzen erfreuen könnt. 🍄🐞🐖🍀 Diese guten Wünsche sende ich mit herzlichen FähndlärWeihnachtsGruss.*
 
-*Üchä Stef 🇨🇭👋*
+*Üchä Stef <svg class="emoji-flagge" viewBox="0 0 32 32" role="img" aria-label="Schweizer Fahne"><rect width="32" height="32" rx="4" fill="#d52b1e"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg>👋*
 
 Die erste Fähndlerprobe im neuen Jahr findet am **Mittwoch, 6. Januar 2027** statt. Wir freuen uns auf euch!
 
