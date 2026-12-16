@@ -37,9 +37,9 @@ Zuerst wurde aber fleissig geschwungen: Wir haben intensiv für den Grossen Heim
 
 Nach dem Training richtete unser Präsident Stef noch ein paar Worte an alle. Danach durften wir einen feinen Apéro geniessen: heisse Würste mit Brot und Senf, feiner selbstgemachter Lebkuchen mit Schokoladenüberzug von Nicole (*«mmmh, fein gsi!»*), guter Wein und weitere Getränke. Organisiert hat den letzten Monatsapéro des Jahres Christian Kuster. Es war alles sehr fein, und dafür sagen alle, die dabei waren, ein herzliches Dankeschön!
 
-*Es dauert nicht mehr lange und wir können die Tage von 2026 an einer Hand abzählen. Schon bald starten wir wieder in ein neues Jahr, das uns viel Frieden, Freude, Fröhlichkeit, treue Freunde und eine tip tope Gesundheit bescheren soll. Erlebt viele Momente an denen ihr Euch von Herzen erfreuen könnt. 🍄🐞🐖🍀 Diese guten Wünsche sende ich mit herzlichen FähndlärWeihnachtsGruss.*
+*Es dauert nicht mehr lange und wir können die Tage von 2026 an einer Hand abzählen. Schon bald starten wir wieder in ein neues Jahr, das uns viel Frieden, Freude, Fröhlichkeit, treue Freunde und eine tip tope Gesundheit bescheren soll. Erlebt viele Momente an denen ihr Euch von Herzen erfreuen könnt. Diese guten Wünsche sende ich mit herzlichen FähndlärWeihnachtsGruss.*
 
-*Üchä Stef <svg class="emoji-flagge" viewBox="0 0 32 32" role="img" aria-label="Schweizer Fahne"><rect width="32" height="32" rx="4" fill="#d52b1e"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg>👋*
+*Üchä Stef <svg class="emoji-flagge" viewBox="0 0 32 32" role="img" aria-label="Schweizer Fahne"><rect width="32" height="32" rx="4" fill="#d52b1e"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg>*
 
 Die erste Fähndlerprobe im neuen Jahr findet am **Mittwoch, 6. Januar 2027** statt. Wir freuen uns auf euch!
 
