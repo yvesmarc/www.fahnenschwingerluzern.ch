@@ -1,0 +1,40 @@
+---
+title: "Letzte Probe des Jahres mit Abschlussapéro"
+date: 2026-12-16
+bild: "/assets/img/news/uebungsabend-2026-01.webp"
+---
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-01.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-02.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-03.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-04.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-05.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-06.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-07.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-08.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-09.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-10.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-11.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-12.webp)
+
+![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-13.webp)
+
+Einmal im Monat lassen wir das Training mit einem gemütlichen Monatsapéro ausklingen. Im Dezember gab es gleich zwei davon, denn am 16. Dezember stand die letzte Probe des Jahres an, und dazu gehört natürlich ein Abschlussapéro.
+
+Zuerst wurde aber fleissig geschwungen: Wir haben intensiv für den Grossen Heimatabend vom 10. April 2027 geübt, und auch unser Nachwuchs liess die Fahnen mit Begeisterung fliegen.
+
+Nach dem Training richtete unser Präsident noch ein paar Worte an alle und blickte auf das vergangene Vereinsjahr zurück. Danach durften wir einen feinen Apéro geniessen: heisse Würste mit Brot und Senf, ein feiner Kuchen, guter Wein und weitere Getränke. Organisiert hat alles Christian Kuster. Herzlichen Dank, Christian, das war ein wunderbarer Abschluss!
+
+Wir wünschen allen schöne Festtage und einen guten Rutsch ins neue Jahr. Die erste Probe im neuen Jahr findet am **Mittwoch, 6. Januar 2027** statt. Wir freuen uns auf euch!
+
+<video controls preload="none" playsinline poster="/assets/img/news/uebungsabend-2026-video.jpg" style="width:100%;max-width:720px;display:block;margin:1.5rem auto;border-radius:12px"><source src="/assets/img/news/uebungsabend-2026-video.mp4" type="video/mp4"></video>
