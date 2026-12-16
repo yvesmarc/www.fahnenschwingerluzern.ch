@@ -9,7 +9,9 @@ Wir sind die Fahnenschwinger-Vereinigung Luzern und Umgebung und unser Ziel ist 
 
 ![Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/verein-gruppenbild.jpg)
 
-Wir haben viel zu bieten, darunter jährlich einen abwechslungsreichen Heimatabend und vier Fahnenschwinger-Kurse für Anfänger und Fortgeschrittene. Ausserdem nehmen wir mindestens an einem Jodlerfest pro Jahr teil und veranstalten viermal im Jahr Plauschkegeln. Das Jahr endet traditionell mit einem Chlausjassen und wir treten regelmässig an Schwing- und Jodlerfesten sowie beim Swiss City Marathon in Luzern und vielen anderen Events auf.
+Unser Höhepunkt im Vereinsjahr ist der **Grosse Heimatabend**. Dazu laden wir befreundete Jodlerklubs, Trachtengruppen, Alphornbläser und weitere Gäste ein und gestalten gemeinsam einen abwechslungsreichen Abend voller Brauchtum, mit Fahnenschwingen, Jodelgesang, Alphornklängen und einer grossen Tombola. Der nächste Grosse Heimatabend findet am [10. April 2027 im Le Théâtre in Emmenbrücke](/news/heimatabend-2027-programm/) statt.
+
+Daneben bieten wir jedes Jahr vier Fahnenschwinger-Kurse für Anfänger und Fortgeschrittene an. Wir nehmen an verschiedenen Schwing- und Jodlerfesten teil und treten an vielen weiteren Anlässen auf, zum Beispiel beim Swiss City Marathon in Luzern. Das Vereinsjahr lassen wir traditionell mit einem gemütlichen Fähndler-Picknick ausklingen.
 
 Für unsere Auftritte in einer Halle brauchen wir eine Raumhöhe von mindestens 8,5 Metern. Jeder von uns bestimmt selbst das Gewicht seiner Fahne und das Kantonswappen, mit dem er auftreten möchte.
 
