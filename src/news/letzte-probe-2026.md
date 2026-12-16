@@ -1,8 +1,10 @@
 ---
 title: "Letzte Probe des Jahres mit Abschlussapéro"
 date: 2026-12-16
-bild: "/assets/img/news/uebungsabend-2026-01.webp"
+bild: "/assets/img/news/uebungsabend-2026-14.webp"
 ---
+![Heisse Würste für den Abschlussapéro](/assets/img/news/uebungsabend-2026-14.webp)
+
 ![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-01.webp)
 
 ![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-02.webp)
@@ -33,8 +35,12 @@ Einmal im Monat lassen wir das Training mit einem gemütlichen Monatsapéro ausk
 
 Zuerst wurde aber fleissig geschwungen: Wir haben intensiv für den Grossen Heimatabend vom 10. April 2027 geübt, und auch unser Nachwuchs liess die Fahnen mit Begeisterung fliegen.
 
-Nach dem Training richtete unser Präsident noch ein paar Worte an alle und blickte auf das vergangene Vereinsjahr zurück. Danach durften wir einen feinen Apéro geniessen: heisse Würste mit Brot und Senf, ein feiner Kuchen, guter Wein und weitere Getränke. Organisiert hat alles Christian Kuster. Herzlichen Dank, Christian, das war ein wunderbarer Abschluss!
+Nach dem Training richtete unser Präsident Stef noch ein paar Worte an alle. Danach durften wir einen feinen Apéro geniessen: heisse Würste mit Brot und Senf, ein feiner Kuchen, guter Wein und weitere Getränke. Organisiert hat den letzten Monatsapéro des Jahres Christian Kuster. Es war alles sehr fein, und dafür sagen alle, die dabei waren, ein herzliches Dankeschön!
 
-Wir wünschen allen schöne Festtage und einen guten Rutsch ins neue Jahr. Die erste Probe im neuen Jahr findet am **Mittwoch, 6. Januar 2027** statt. Wir freuen uns auf euch!
+> Es dauert nicht mehr lange, und wir können die Tage von 2026 an einer Hand abzählen. Schon bald starten wir in ein neues Jahr, das uns viel Frieden, Freude, Fröhlichkeit, treue Freunde und eine tipptoppe Gesundheit bescheren soll. Erlebt viele Momente, an denen ihr euch von Herzen erfreuen könnt. Diese guten Wünsche sende ich mit einem herzlichen Fähndler-Weihnachtsgruss.
+>
+> *Euer Stef*
+
+Die erste Fähndlerprobe im neuen Jahr findet am **Mittwoch, 6. Januar 2027** statt. Wir freuen uns auf euch!
 
 <video controls preload="none" playsinline poster="/assets/img/news/uebungsabend-2026-video.jpg" style="width:100%;max-width:720px;display:block;margin:1.5rem auto;border-radius:12px"><source src="/assets/img/news/uebungsabend-2026-video.mp4" type="video/mp4"></video>
