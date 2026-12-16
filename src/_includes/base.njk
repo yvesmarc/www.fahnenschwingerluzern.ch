@@ -78,7 +78,7 @@
       </div>
       <div>
         <p class="fuss-titel">Training</p>
-        <p>Mittwoch, 18:30 – 20:00 Uhr<br>{{ kontakt.ort }}<br>{{ kontakt.adresse | replace("\n", "<br>") | safe }}</p>
+        <p><span style="white-space:nowrap">Mittwoch, 18:30–20:00 Uhr</span><br>{{ kontakt.ort }}<br>{{ kontakt.adresse | replace("\n", "<br>") | safe }}</p>
         <p><a href="https://maps.google.com/?q={{ kontakt.karte_suche | urlencode }}" target="_blank" rel="noopener">Route planen →</a></p>
       </div>
       <div>
