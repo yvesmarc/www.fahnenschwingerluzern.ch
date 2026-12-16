@@ -3,8 +3,6 @@ title: "Letzte Probe des Jahres mit Abschlussapéro"
 date: 2026-12-16
 bild: "/assets/img/news/uebungsabend-2026-14.webp"
 ---
-![Heisse Würste für den Abschlussapéro](/assets/img/news/uebungsabend-2026-14.webp)
-
 ![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-01.webp)
 
 ![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-02.webp)
@@ -14,6 +12,8 @@ bild: "/assets/img/news/uebungsabend-2026-14.webp"
 ![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-04.webp)
 
 ![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-05.webp)
+
+![Heisse Würste für den Abschlussapéro](/assets/img/news/uebungsabend-2026-14.webp)
 
 ![Übungsabend der Fahnenschwinger-Vereinigung Luzern und Umgebung](/assets/img/news/uebungsabend-2026-06.webp)
 
